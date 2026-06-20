@@ -1,0 +1,93 @@
+{
+  "version": "0.4",
+  "title": "Oath How It Works",
+  "type": "container",
+  "content": [
+    {
+      "id": "h0w0t00",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_css_classes": "oath-howto",
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "flex_align_items": "center",
+        "flex_gap": { "unit": "px", "size": 48 },
+        "padding": { "unit": "px", "top": "100", "right": "0", "bottom": "100", "left": "0", "isLinked": false },
+        "background_background": "classic",
+        "background_color": "#FFFFFF"
+      },
+      "elements": [
+        {
+          "id": "h0head0",
+          "elType": "container",
+          "isInner": true,
+          "settings": { "flex_direction": "column", "flex_align_items": "center", "flex_gap": { "unit": "px", "size": 0 }, "width": { "unit": "%", "size": 100 } },
+          "elements": [
+            { "id": "h0eyeb0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-section-eyebrow", "title": "HOW IT WORKS", "header_size": "h6", "align": "center" }, "elements": [] },
+            { "id": "h0titl0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-section-title", "title": "From Cart to COA in Four Steps", "header_size": "h2", "align": "center" }, "elements": [] }
+          ]
+        },
+        {
+          "id": "h0step0",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "_css_classes": "oath-howto__steps",
+            "flex_direction": "row",
+            "flex_direction_mobile": "column",
+            "flex_gap": { "unit": "px", "size": 24, "column": "24", "row": "36" },
+            "width": { "unit": "%", "size": 100 }
+          },
+          "elements": [
+            {
+              "id": "h0s100",
+              "elType": "container",
+              "isInner": true,
+              "settings": { "_css_classes": "oath-howto__step", "width": { "unit": "%", "size": 25 }, "width_mobile": { "unit": "%", "size": 100 }, "flex_direction": "column", "flex_align_items": "center", "flex_gap": { "unit": "px", "size": 0 } },
+              "elements": [
+                { "id": "h0s1n00", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-step__num", "title": "1", "header_size": "h3" }, "elements": [] },
+                { "id": "h0s1t00", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-step__title", "title": "Browse the Catalog", "header_size": "h4" }, "elements": [] },
+                { "id": "h0s1d00", "elType": "widget", "widgetType": "text-editor", "settings": { "_css_classes": "oath-step__desc", "editor": "<p>Choose from verified, lab-tested research compounds.</p>" }, "elements": [] }
+              ]
+            },
+            {
+              "id": "h0s200",
+              "elType": "container",
+              "isInner": true,
+              "settings": { "_css_classes": "oath-howto__step", "width": { "unit": "%", "size": 25 }, "width_mobile": { "unit": "%", "size": 100 }, "flex_direction": "column", "flex_align_items": "center", "flex_gap": { "unit": "px", "size": 0 } },
+              "elements": [
+                { "id": "h0s2n00", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-step__num", "title": "2", "header_size": "h3" }, "elements": [] },
+                { "id": "h0s2t00", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-step__title", "title": "Place Your Order", "header_size": "h4" }, "elements": [] },
+                { "id": "h0s2d00", "elType": "widget", "widgetType": "text-editor", "settings": { "_css_classes": "oath-step__desc", "editor": "<p>Secure checkout with fast, encrypted payment.</p>" }, "elements": [] }
+              ]
+            },
+            {
+              "id": "h0s300",
+              "elType": "container",
+              "isInner": true,
+              "settings": { "_css_classes": "oath-howto__step", "width": { "unit": "%", "size": 25 }, "width_mobile": { "unit": "%", "size": 100 }, "flex_direction": "column", "flex_align_items": "center", "flex_gap": { "unit": "px", "size": 0 } },
+              "elements": [
+                { "id": "h0s3n00", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-step__num", "title": "3", "header_size": "h3" }, "elements": [] },
+                { "id": "h0s3t00", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-step__title", "title": "Ships From the USA", "header_size": "h4" }, "elements": [] },
+                { "id": "h0s3d00", "elType": "widget", "widgetType": "text-editor", "settings": { "_css_classes": "oath-step__desc", "editor": "<p>Quick, discreet shipping with proper packaging.</p>" }, "elements": [] }
+              ]
+            },
+            {
+              "id": "h0s400",
+              "elType": "container",
+              "isInner": true,
+              "settings": { "_css_classes": "oath-howto__step", "width": { "unit": "%", "size": 25 }, "width_mobile": { "unit": "%", "size": 100 }, "flex_direction": "column", "flex_align_items": "center", "flex_gap": { "unit": "px", "size": 0 } },
+              "elements": [
+                { "id": "h0s4n00", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-step__num", "title": "4", "header_size": "h3" }, "elements": [] },
+                { "id": "h0s4t00", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-step__title", "title": "COA in Your Inbox", "header_size": "h4" }, "elements": [] },
+                { "id": "h0s4d00", "elType": "widget", "widgetType": "text-editor", "settings": { "_css_classes": "oath-step__desc", "editor": "<p>Receive the batch Certificate of Analysis with your order.</p>" }, "elements": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": []
+}

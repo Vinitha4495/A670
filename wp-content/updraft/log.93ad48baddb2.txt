@@ -1,0 +1,575 @@
+0000.000 (0) Opened log file at time: Tue, 16 Jun 2026 08:27:31 +0000 on https://devapp.stallioni.com/A670
+0000.016 (0) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.26.5 WP: 7.0 PHP: 8.4.21 (fpm-fcgi, Linux mail.stallioni.com 6.8.0-110-generic #110-Ubuntu SMP PREEMPT_DYNAMIC Thu Mar 19 15:09:20 UTC 2026 x86_64) MySQL: 8.0.46-0ubuntu0.24.04.2 (max packet size=1073741824) WPLANG: en_US Server: Apache/2.4.67 (Ubuntu) safe_mode: 0 max_execution_time: 900 memory_limit: 2048M (used: 17.2M | 18M) multisite: N openssl: OpenSSL 3.0.13 30 Jan 2024 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.026 (0) Free space on disk containing Updraft's temporary directory: 292096.4 MB
+0000.043 (0) Tasks: Backup files: 1 (schedule: daily) Backup DB: 1 (schedule: daily)
+0000.068 (0) Requesting semaphore lock (fd) (apparently not via scheduler)
+0000.113 (0) Set semaphore last lock (fd) time to 2026-06-16 08:27:31
+0000.131 (0) Semaphore lock (fd) complete
+0000.194 (0) Backup run: resumption=0, nonce=93ad48baddb2, file_nonce=93ad48baddb2 begun at=1781598451 (0s ago), job type=backup
+0000.252 (0) Scheduling a resumption (1) after 300 seconds (1781598752) in case this run gets aborted
+0000.347 (0) Checking if we have a zip executable available
+0000.353 (0) Testing: /usr/bin/zip
+0000.368 (0) Output: zip warning: binziptest/test.zip not found or empty
+0000.393 (0) Output: adding: binziptest/subdir1/	(in=0) (out=0) (stored 0%)
+0000.441 (0) Output: adding: binziptest/subdir1/subdir2/	(in=0) (out=0) (stored 0%)
+0000.458 (0) Output: adding: binziptest/subdir1/subdir2/test.html	(in=131) (out=107) (deflated 18%)
+0000.467 (0) Output: total bytes=131, compressed=107 -> 18% savings
+0000.531 (0) Output: adding: binziptest/subdir1/subdir2/test2.html	(in=138) (out=113) (deflated 18%)
+0000.563 (0) Output: total bytes=269, compressed=220 -> 18% savings
+0000.577 (0) Working binary zip found: /usr/bin/zip
+0000.613 (0) Zip engine: found/will use a binary zip: /usr/bin/zip
+0000.624 (0) Creation of backups of directories: beginning
+0000.695 (0) Beginning creation of dump of plugins (split every: 25 MB)
+0003.425 (0) Total entities for the zip file: 2304 directories, 12295 files (0 skipped as non-modified), 178.7 MB
+0003.624 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 2.0 seconds have passed since the last write (0 MB, 1 (1) files added so far); re-opening (prior size: 0 KB)
+0003.797 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: size is now: 0.50 MB
+0003.847 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 100 files added (on-disk size: 550.9 KB)
+0003.863 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 200 files added (on-disk size: 550.9 KB)
+0003.872 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 300 files added (on-disk size: 550.9 KB)
+0003.878 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 400 files added (on-disk size: 550.9 KB)
+0003.895 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 500 files added (on-disk size: 550.9 KB)
+0003.928 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 600 files added (on-disk size: 550.9 KB)
+0003.951 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 700 files added (on-disk size: 550.9 KB)
+0003.994 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 800 files added (on-disk size: 550.9 KB)
+0004.010 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 900 files added (on-disk size: 550.9 KB)
+0004.026 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 1000 files added (on-disk size: 550.9 KB)
+0004.041 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (8.4 MB, 12295 files batched, 1001 (1002) added so far); re-opening (prior size: 550.9 KB)
+0005.431 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: size is now: 2.80 MB
+0005.450 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 1100 files added (on-disk size: 2898.1 KB)
+0005.460 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 1200 files added (on-disk size: 2898.1 KB)
+0005.481 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 1300 files added (on-disk size: 2898.1 KB)
+0005.530 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 1400 files added (on-disk size: 2898.1 KB)
+0005.543 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 1500 files added (on-disk size: 2898.1 KB)
+0005.573 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 1600 files added (on-disk size: 2898.1 KB)
+0005.694 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 1700 files added (on-disk size: 2898.1 KB)
+0005.783 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 1800 files added (on-disk size: 2898.1 KB)
+0006.010 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 1900 files added (on-disk size: 2898.1 KB)
+0006.070 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 2000 files added (on-disk size: 2898.1 KB)
+0006.092 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (7.8 MB, 12295 files batched, 1001 (2003) added so far); re-opening (prior size: 2898.1 KB)
+0007.872 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: size is now: 4.90 MB
+0007.923 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 2100 files added (on-disk size: 5060.5 KB)
+0007.946 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 2200 files added (on-disk size: 5060.5 KB)
+0007.958 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 2300 files added (on-disk size: 5060.5 KB)
+0007.967 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 2400 files added (on-disk size: 5060.5 KB)
+0007.981 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 2500 files added (on-disk size: 5060.5 KB)
+0007.993 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 2600 files added (on-disk size: 5060.5 KB)
+0008.011 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 2700 files added (on-disk size: 5060.5 KB)
+0008.025 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 2800 files added (on-disk size: 5060.5 KB)
+0008.037 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 2900 files added (on-disk size: 5060.5 KB)
+0008.044 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 3000 files added (on-disk size: 5060.5 KB)
+0008.052 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (10.4 MB, 12295 files batched, 1001 (3004) added so far); re-opening (prior size: 5060.5 KB)
+0010.489 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: size is now: 11.90 MB
+0010.515 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 3100 files added (on-disk size: 12142.9 KB)
+0010.524 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 3200 files added (on-disk size: 12142.9 KB)
+0010.532 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 3300 files added (on-disk size: 12142.9 KB)
+0010.546 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 3400 files added (on-disk size: 12142.9 KB)
+0010.625 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 3500 files added (on-disk size: 12142.9 KB)
+0010.680 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 3600 files added (on-disk size: 12142.9 KB)
+0010.964 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 3700 files added (on-disk size: 12142.9 KB)
+0011.035 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 3800 files added (on-disk size: 12142.9 KB)
+0011.048 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 3900 files added (on-disk size: 12142.9 KB)
+0011.119 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 4000 files added (on-disk size: 12142.9 KB)
+0011.129 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (10.2 MB, 12295 files batched, 1001 (4005) added so far); re-opening (prior size: 12142.9 KB)
+0012.975 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: size is now: 15.00 MB
+0012.996 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 4100 files added (on-disk size: 15311.2 KB)
+0013.010 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 4200 files added (on-disk size: 15311.2 KB)
+0013.017 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 4300 files added (on-disk size: 15311.2 KB)
+0013.030 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 4400 files added (on-disk size: 15311.2 KB)
+0013.039 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 4500 files added (on-disk size: 15311.2 KB)
+0013.046 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 4600 files added (on-disk size: 15311.2 KB)
+0013.073 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 4700 files added (on-disk size: 15311.2 KB)
+0013.085 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 4800 files added (on-disk size: 15311.2 KB)
+0013.100 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 4900 files added (on-disk size: 15311.2 KB)
+0013.107 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 5000 files added (on-disk size: 15311.2 KB)
+0013.123 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (11.8 MB, 12295 files batched, 1001 (5006) added so far); re-opening (prior size: 15311.2 KB)
+0016.244 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: size is now: 18.30 MB
+0016.311 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 5100 files added (on-disk size: 18755 KB)
+0016.344 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 5200 files added (on-disk size: 18755 KB)
+0016.372 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 5300 files added (on-disk size: 18755 KB)
+0016.394 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 5400 files added (on-disk size: 18755 KB)
+0016.431 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 5500 files added (on-disk size: 18755 KB)
+0016.446 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 5600 files added (on-disk size: 18755 KB)
+0016.465 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 5700 files added (on-disk size: 18755 KB)
+0016.566 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 5800 files added (on-disk size: 18755 KB)
+0016.681 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 5900 files added (on-disk size: 18755 KB)
+0016.691 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 6000 files added (on-disk size: 18755 KB)
+0016.703 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (4.9 MB, 12295 files batched, 1001 (6007) added so far); re-opening (prior size: 18755 KB)
+0018.788 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 6100 files added (on-disk size: 20469.7 KB)
+0018.805 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 6200 files added (on-disk size: 20469.7 KB)
+0018.831 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 6300 files added (on-disk size: 20469.7 KB)
+0018.896 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 6400 files added (on-disk size: 20469.7 KB)
+0018.972 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 6500 files added (on-disk size: 20469.7 KB)
+0018.996 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 6600 files added (on-disk size: 20469.7 KB)
+0019.028 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 6700 files added (on-disk size: 20469.7 KB)
+0019.039 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 6800 files added (on-disk size: 20469.7 KB)
+0019.055 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 6900 files added (on-disk size: 20469.7 KB)
+0019.075 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 7000 files added (on-disk size: 20469.7 KB)
+0019.092 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (8.2 MB, 12295 files batched, 1001 (7008) added so far); re-opening (prior size: 20469.7 KB)
+0021.984 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 7100 files added (on-disk size: 23201 KB)
+0021.999 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 7200 files added (on-disk size: 23201 KB)
+0022.007 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 7300 files added (on-disk size: 23201 KB)
+0022.040 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 7400 files added (on-disk size: 23201 KB)
+0022.051 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.tmp: 7500 files added (on-disk size: 23201 KB)
+0022.073 (0) Adding batch to zip file (UpdraftPlus_BinZip): possibly approaching split limit (6.6 MB, 558 (7566) files added so far); last ratio: 0.3255; re-opening (prior size: 23201 KB)
+0023.646 (0) Zip size is at/near split limit (25.5 MB / 25 MB) - bumping index (from: 0)
+0023.925 (0) Creating zip file manifest (backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.list-temp.tmp)
+0023.956 (0) Successfully created zip file manifest (size: 717400)
+0023.976 (0) Created plugins zip (0) - 26072.7 KB in 23 s (1135.9 KB/s) (checksums: sha1: 4f0b23cc2ab4a200759f5d14e241b6d0cdaec701, sha256: 991dc599127b2389b9b24b7c9daff3a50b8aac263461d469e181a16fb9ee1335)
+0024.053 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0024.062 (0) No remote despatch: user chose no remote backup service
+0024.134 (0) Recording as successfully uploaded: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip
+0024.189 (0) Deleting zip manifest (backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip.list.tmp)
+0024.242 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0024.357 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 7600 files added (on-disk size: 0 KB)
+0024.373 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 7700 files added (on-disk size: 0 KB)
+0024.400 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 7800 files added (on-disk size: 0 KB)
+0024.419 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 7900 files added (on-disk size: 0 KB)
+0024.434 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 8000 files added (on-disk size: 0 KB)
+0024.449 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 8100 files added (on-disk size: 0 KB)
+0024.463 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 8200 files added (on-disk size: 0 KB)
+0024.488 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 8300 files added (on-disk size: 0 KB)
+0024.505 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 8400 files added (on-disk size: 0 KB)
+0024.515 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 8500 files added (on-disk size: 0 KB)
+0024.539 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (9.1 MB, 12295 files batched, 1001 (8567) added so far); re-opening (prior size: 0 KB)
+0027.074 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: size is now: 3.90 MB
+0027.136 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 8600 files added (on-disk size: 4041.2 KB)
+0027.148 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 8700 files added (on-disk size: 4041.2 KB)
+0027.160 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 8800 files added (on-disk size: 4041.2 KB)
+0027.186 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 8900 files added (on-disk size: 4041.2 KB)
+0027.199 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 9000 files added (on-disk size: 4041.2 KB)
+0027.216 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 9100 files added (on-disk size: 4041.2 KB)
+0027.234 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 9200 files added (on-disk size: 4041.2 KB)
+0027.246 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 9300 files added (on-disk size: 4041.2 KB)
+0027.262 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 9400 files added (on-disk size: 4041.2 KB)
+0027.278 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 9500 files added (on-disk size: 4041.2 KB)
+0027.303 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 25 MB added on this batch (25.2 MB, 12295 files batched, 994 (9561) added so far); re-opening (prior size: 4041.2 KB)
+0033.811 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: size is now: 11.20 MB
+0033.848 (0) A useful amount of data was added after this amount of zip processing: 7.6 s (normalised: 7.6 s, rate: 3379.9 KB/s)
+0033.871 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 9600 files added (on-disk size: 11514 KB)
+0033.880 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 9700 files added (on-disk size: 11514 KB)
+0033.892 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 9800 files added (on-disk size: 11514 KB)
+0033.918 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 9900 files added (on-disk size: 11514 KB)
+0033.955 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 10000 files added (on-disk size: 11514 KB)
+0033.962 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 10100 files added (on-disk size: 11514 KB)
+0034.009 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 10200 files added (on-disk size: 11514 KB)
+0034.033 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 10300 files added (on-disk size: 11514 KB)
+0034.053 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 10400 files added (on-disk size: 11514 KB)
+0034.067 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 10500 files added (on-disk size: 11514 KB)
+0034.086 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (15.2 MB, 12295 files batched, 1001 (10562) added so far); re-opening (prior size: 11514 KB)
+0037.528 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: size is now: 17.20 MB
+0037.556 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 10600 files added (on-disk size: 17606.3 KB)
+0037.582 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 10700 files added (on-disk size: 17606.3 KB)
+0037.608 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 10800 files added (on-disk size: 17606.3 KB)
+0037.646 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 10900 files added (on-disk size: 17606.3 KB)
+0037.657 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: 11000 files added (on-disk size: 17606.3 KB)
+0037.666 (0) Adding batch to zip file (UpdraftPlus_BinZip): possibly approaching split limit (18.8 MB, 454 (11016) files added so far); last ratio: 0.391; re-opening (prior size: 17606.3 KB)
+0039.634 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.tmp: size is now: 22.40 MB
+0039.661 (0) Zip size is at/near split limit (22.4 MB / 25 MB) - bumping index (from: 1)
+0039.824 (0) Creating zip file manifest (backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.list-temp.tmp)
+0039.847 (0) Successfully created zip file manifest (size: 297530)
+0039.891 (0) Created plugins zip (1) - 22973.5 KB in 15.7 s (1463.9 KB/s) (checksums: sha1: c00eec5a0d5ee98b4fe8f84d9e3eb0c8178fb415, sha256: cfd8891d1b7fdff2850ce0b035d3a5a7e84d7e09f24f74ad6948e99580cdc716)
+0039.966 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0039.978 (0) No remote despatch: user chose no remote backup service
+0040.015 (0) Recording as successfully uploaded: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip
+0040.080 (0) Deleting zip manifest (backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip.list.tmp)
+0040.172 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0040.209 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins3.zip.tmp: 11100 files added (on-disk size: 0 KB)
+0040.222 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins3.zip.tmp: 11200 files added (on-disk size: 0 KB)
+0040.236 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 25 MB added on this batch (25.2 MB, 12295 files batched, 252 (11268) added so far); re-opening (prior size: 0 KB)
+0041.985 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins3.zip.tmp: size is now: 5.60 MB
+0042.008 (0) A useful amount of data was added after this amount of zip processing: 2.8 s (normalised: 2.8 s, rate: 9270.6 KB/s)
+0042.025 (0) Performance is good - but we will not increase the amount of data we batch, as we are already at the present limit (time=2.7825520038605, normalised_time=2.7614231308464, max_time=42.02495598793, data points known=1, max_bytes=26214400)
+0042.062 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins3.zip.tmp: 11300 files added (on-disk size: 5748.1 KB)
+0042.080 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins3.zip.tmp: 11400 files added (on-disk size: 5748.1 KB)
+0042.118 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins3.zip.tmp: 11500 files added (on-disk size: 5748.1 KB)
+0042.137 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins3.zip.tmp: 11600 files added (on-disk size: 5748.1 KB)
+0042.152 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins3.zip.tmp: 11700 files added (on-disk size: 5748.1 KB)
+0042.187 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins3.zip.tmp: 11800 files added (on-disk size: 5748.1 KB)
+0042.378 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins3.zip.tmp: 11900 files added (on-disk size: 5748.1 KB)
+0042.415 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins3.zip.tmp: 12000 files added (on-disk size: 5748.1 KB)
+0042.429 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins3.zip.tmp: 12100 files added (on-disk size: 5748.1 KB)
+0042.458 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins3.zip.tmp: 12200 files added (on-disk size: 5748.1 KB)
+0042.477 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (16.5 MB, 12295 files batched, 1001 (12269) added so far); re-opening (prior size: 5748.1 KB)
+0045.030 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins3.zip.tmp: size is now: 10.30 MB
+0045.220 (0) Creating zip file manifest (backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins3.zip.list-temp.tmp)
+0045.265 (0) Successfully created zip file manifest (size: 107371)
+0045.448 (0) Created plugins zip (2) - 10601.1 KB in 5.5 s (1919.7 KB/s) (sha1: 16e28cb7257a6f4467bef5b2f44ba0dd6c8ee924, sha256: 6464d7d7ccc12fc9a09b788f3f5bc294663ac871de886c8d2b84358694f55ed2)
+0045.500 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0045.512 (0) No remote despatch: user chose no remote backup service
+0045.524 (0) Recording as successfully uploaded: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins3.zip
+0045.547 (0) Deleting zip manifest (backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins3.zip.list.tmp)
+0045.588 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0045.658 (0) Beginning creation of dump of themes (split every: 25 MB)
+0045.758 (0) Total entities for the zip file: 117 directories, 814 files (0 skipped as non-modified), 28.1 MB
+0045.770 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-themes.zip.tmp: 100 files added (on-disk size: 0 KB)
+0045.779 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-themes.zip.tmp: 200 files added (on-disk size: 0 KB)
+0045.811 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-themes.zip.tmp: 300 files added (on-disk size: 0 KB)
+0045.824 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-themes.zip.tmp: 400 files added (on-disk size: 0 KB)
+0045.849 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-themes.zip.tmp: 500 files added (on-disk size: 0 KB)
+0045.865 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-themes.zip.tmp: 600 files added (on-disk size: 0 KB)
+0045.882 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 25 MB added on this batch (25.8 MB, 814 files batched, 663 (663) added so far); re-opening (prior size: 0 KB)
+0048.926 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-themes.zip.tmp: size is now: 22.30 MB
+0048.986 (0) A useful amount of data was added after this amount of zip processing: 3.8 s (normalised: 3.7 s, rate: 7012.6 KB/s)
+0049.004 (0) Performance is good - but we will not increase the amount of data we batch, as we are already at the present limit (time=3.7612380981445, normalised_time=3.6505815170137, max_time=49.004070997238, data points known=1, max_bytes=26214400)
+0049.043 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-themes.zip.tmp: 700 files added (on-disk size: 22878.6 KB)
+0049.063 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-themes.zip.tmp: 800 files added (on-disk size: 22878.6 KB)
+0049.684 (0) Creating zip file manifest (backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-themes.zip.list-temp.tmp)
+0049.693 (0) Successfully created zip file manifest (size: 57295)
+0049.899 (0) Created themes zip (0) - 23636.9 KB in 4.2 s (5617 KB/s) (sha1: 9c1869f79f1c4a9ea0da35c1829d29da4bf01cde, sha256: 6a8d892663a130f898cac747250b95cb8d904d368104b97f7549583aa4422d15)
+0049.936 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0049.942 (0) No remote despatch: user chose no remote backup service
+0049.951 (0) Recording as successfully uploaded: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-themes.zip
+0049.969 (0) Deleting zip manifest (backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-themes.zip.list.tmp)
+0049.989 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0050.035 (0) Exclusion option setting (uploads): 
+0050.043 (0) Looking for candidates to backup in: /var/www/devapp.stallioni.com/public_html/A670/wp-content/uploads
+0050.073 (0) finding files: 2018: adding to list (1)
+0050.130 (0) finding files: woocommerce-placeholder-100x100.webp: adding to list (2)
+0050.141 (0) finding files: redux: adding to list (3)
+0050.148 (0) finding files: wpcf7_uploads: adding to list (4)
+0050.156 (0) finding files: woocommerce_uploads: adding to list (5)
+0050.163 (0) finding files: woocommerce-placeholder-1024x1024.webp: adding to list (6)
+0050.183 (0) finding files: woocommerce-placeholder-350x350.webp: adding to list (7)
+0050.192 (0) finding files: woocommerce-placeholder-768x768.webp: adding to list (8)
+0050.219 (0) finding files: 2016: adding to list (9)
+0050.240 (0) finding files: woocommerce-placeholder-300x300.webp: adding to list (10)
+0050.262 (0) finding files: woocommerce-placeholder.webp: adding to list (11)
+0050.280 (0) finding files: woocommerce-placeholder-680x680.webp: adding to list (12)
+0050.321 (0) finding files: 2020: adding to list (13)
+0050.346 (0) finding files: 2015: adding to list (14)
+0050.371 (0) finding files: elementor: adding to list (15)
+0050.388 (0) finding files: woocommerce-placeholder-150x150.webp: adding to list (16)
+0050.428 (0) finding files: wc-logs: adding to list (17)
+0050.464 (0) finding files: 2026: adding to list (18)
+0050.480 (0) Beginning creation of dump of uploads (split every: 25 MB)
+0050.544 (0) Total entities for the zip file: 20 directories, 260 files (0 skipped as non-modified), 10.5 MB
+0050.588 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-uploads.zip.tmp: 100 files added (on-disk size: 0 KB)
+0050.606 (0) Zip: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-uploads.zip.tmp: 200 files added (on-disk size: 0 KB)
+0051.460 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-uploads.zip.tmp: size is now: 10.50 MB
+0051.484 (0) Creating zip file manifest (backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-uploads.zip.list-temp.tmp)
+0051.531 (0) Successfully created zip file manifest (size: 14338)
+0051.810 (0) Created uploads zip (0) - 10734.5 KB in 1.3 s (8399.6 KB/s) (sha1: 7cbc50a95e71d2267567c8c95c1e9fe61f756538, sha256: aa12a9fea774e3648e3a4cebb9a7184a6644f9fba4c25a4efca0d43edafcf77e)
+0051.849 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0051.865 (0) No remote despatch: user chose no remote backup service
+0051.880 (0) Recording as successfully uploaded: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-uploads.zip
+0051.930 (0) Deleting zip manifest (backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-uploads.zip.list.tmp)
+0051.936 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0051.965 (0) No backup of mu-plugins: excluded by user's options
+0052.003 (0) Beginning backup of other directories found in the content directory (index: 0)
+0052.023 (0) Exclusion option setting (others): 
+0052.064 (0) Looking for candidates to backup in: /var/www/devapp.stallioni.com/public_html/A670/wp-content
+0052.091 (0) finding files: updraft: skipping: this is the updraft directory
+0052.121 (0) finding files: uploads: skipping: this is the uploads directory
+0052.135 (0) finding files: plugins: skipping: this is the plugins directory
+0052.155 (0) finding files: themes: skipping: this is the themes directory
+0052.163 (0) finding files: upgrade-temp-backup: adding to list (1)
+0052.216 (0) finding files: upgrade: adding to list (2)
+0052.231 (0) finding files: index.php: adding to list (3)
+0052.266 (0) Total entities for the zip file: 4 directories, 1 files (0 skipped as non-modified), 0 MB
+0052.294 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-others.zip.tmp: size is now: 0.00 MB
+0052.340 (0) Creating zip file manifest (backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-others.zip.list-temp.tmp)
+0052.360 (0) Successfully created zip file manifest (size: 43)
+0052.477 (0) Created others zip (0) - 0.9 KB in 0.2 s (4.9 KB/s) (sha1: 3eba182ea77761d4a42a2fc7e8a8d54e25f2d711, sha256: 8c0cf8bc5c4341da0818e826515b61d06b9302b2ff19e1c762beb83c09e0210d)
+0052.694 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0052.716 (0) No remote despatch: user chose no remote backup service
+0052.729 (0) Recording as successfully uploaded: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-others.zip
+0052.752 (0) Deleting zip manifest (backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-others.zip.list.tmp)
+0052.779 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0052.852 (0) Saving backup status to database (elements: 10)
+0052.877 (0) Beginning creation of database dump (WordPress DB)
+0052.930 (0) SQL compatibility mode is: NO_ZERO_IN_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION
+0052.993 (0) Testing potential mysqldump binary: /usr/bin/mysqldump
+0053.139 (0) Output: /*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;\n/*!40103 SET TIME_ZONE='+00:00' */;\n/*!40014 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0 */;\n/*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;\n/*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;\n/*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;\nDROP TABLE IF EXISTS `wp_options`;\n/*!40101 SET @saved_cs_client     = @@character_set_client */;\n/*!50503 SET character_set_client = utf8mb4 */;\n (truncated - 1615 bytes total)
+0053.161 (0) Working binary mysqldump found: /usr/bin/mysqldump
+0053.380 (0) Table wp_options: Total expected rows (via COUNT): 619
+0053.511 (0) Table wp_options: Rows added in this batch (next record: 16962): 614 (uncompressed bytes in this segment=2076659) in 0.23 seconds
+0053.662 (0) Table wp_options: finishing file(s) (2, 366.2 KB)
+0053.723 (0) Table wp_users: Total expected rows (via COUNT): 1
+0053.729 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0053.756 (0) Table wp_users: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=1600) in 0.04 seconds
+0053.897 (0) Table wp_users: finishing file(s) (2, 0.6 KB)
+0053.960 (0) Table wp_usermeta: Total expected rows (via COUNT): 35
+0053.979 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0054.021 (0) Table wp_usermeta: Rows added in this batch (next record: 39): 35 (uncompressed bytes in this segment=4170) in 0.08 seconds
+0054.210 (0) Table wp_usermeta: finishing file(s) (2, 1.8 KB)
+0054.341 (0) Table wp_actionscheduler_actions: Total expected rows (via COUNT): 187
+0054.435 (0) Table is relatively small; fetch_rows will thus be: 250 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0054.769 (0) Table wp_actionscheduler_actions: Rows added in this batch (next record: 199): 187 (uncompressed bytes in this segment=87678) in 0.52 seconds
+0055.027 (0) Table wp_actionscheduler_actions: finishing file(s) (2, 7.1 KB)
+0055.045 (0) Table wp_actionscheduler_claims: Total expected rows (via COUNT): 0
+0055.066 (0) Table wp_actionscheduler_claims: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=621) in 0.02 seconds
+0055.147 (0) Table wp_actionscheduler_claims: finishing file(s) (2, 0.4 KB)
+0055.209 (0) Table wp_actionscheduler_groups: Total expected rows (via COUNT): 9
+0055.232 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0055.261 (0) Table wp_actionscheduler_groups: Rows added in this batch (next record: 9): 9 (uncompressed bytes in this segment=908) in 0.06 seconds
+0055.320 (0) Table wp_actionscheduler_groups: finishing file(s) (2, 0.5 KB)
+0055.338 (0) Table wp_actionscheduler_logs: Total expected rows (via COUNT): 537
+0055.365 (0) Table wp_actionscheduler_logs: Rows added in this batch (next record: 541): 537 (uncompressed bytes in this segment=47680) in 0.03 seconds
+0055.540 (0) Table wp_actionscheduler_logs: finishing file(s) (2, 5.4 KB)
+0055.663 (0) Table wp_commentmeta: Total expected rows (via COUNT): 0
+0055.723 (0) Table wp_commentmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=721) in 0.12 seconds
+0055.869 (0) Table wp_commentmeta: finishing file(s) (2, 0.4 KB)
+0055.935 (0) Table wp_comments: Total expected rows (via COUNT): 1
+0055.944 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0055.983 (0) Table wp_comments: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=2553) in 0.05 seconds
+0056.058 (0) Table wp_comments: finishing file(s) (2, 0.8 KB)
+0056.104 (0) Table wp_links: Total expected rows (via COUNT): 0
+0056.149 (0) Table wp_links: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1496) in 0.05 seconds
+0056.196 (0) Table wp_links: finishing file(s) (2, 0.5 KB)
+0056.240 (0) Table wp_postmeta: Total expected rows (approximate): 5427
+0056.359 (0) Table wp_postmeta: Rows added in this batch (next record: 6800): 5359 (uncompressed bytes in this segment=2447062) in 0.14 seconds
+0056.407 (0) Table wp_postmeta: finishing file(s) (2, 173.4 KB)
+0056.452 (0) Table wp_posts: Total expected rows (via COUNT): 473
+0056.474 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0056.546 (0) Table wp_posts: Rows added in this batch (next record: 2657): 473 (uncompressed bytes in this segment=827893) in 0.11 seconds
+0056.595 (0) Table wp_posts: finishing file(s) (2, 43.2 KB)
+0056.624 (0) Table wp_term_relationships: Total expected rows (approximate): 419
+0056.640 (0) Table wp_term_relationships: Rows added in this batch (next record: 100000): 419 (uncompressed bytes in this segment=6997) in 0.02 seconds
+0056.672 (0) Table wp_term_relationships: finishing file(s) (2, 1.4 KB)
+0056.735 (0) Table wp_term_taxonomy: Total expected rows (via COUNT): 55
+0056.771 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0056.830 (0) Table wp_term_taxonomy: Rows added in this batch (next record: 55): 55 (uncompressed bytes in this segment=2956) in 0.12 seconds
+0056.915 (0) Table wp_term_taxonomy: finishing file(s) (2, 0.9 KB)
+0056.960 (0) Table wp_termmeta: Total expected rows (via COUNT): 117
+0056.972 (0) Table is relatively small; fetch_rows will thus be: 200 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0057.028 (0) Table wp_termmeta: Rows added in this batch (next record: 117): 117 (uncompressed bytes in this segment=4579) in 0.08 seconds
+0057.090 (0) Table wp_termmeta: finishing file(s) (2, 1 KB)
+0057.109 (0) Table wp_terms: Total expected rows (via COUNT): 55
+0057.125 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0057.143 (0) Table wp_terms: Rows added in this batch (next record: 55): 55 (uncompressed bytes in this segment=2570) in 0.04 seconds
+0057.171 (0) Table wp_terms: finishing file(s) (2, 1 KB)
+0057.206 (0) Table wp_wc_category_lookup: Total expected rows (approximate): 5
+0057.231 (0) Table wp_wc_category_lookup: Rows added in this batch (next record: 1000): 5 (uncompressed bytes in this segment=625) in 0.03 seconds
+0057.281 (0) Table wp_wc_category_lookup: finishing file(s) (2, 0.4 KB)
+0057.354 (0) Table wp_wc_product_meta_lookup: Total expected rows (via COUNT): 2
+0057.396 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0057.522 (0) Table wp_wc_product_meta_lookup: Rows added in this batch (next record: 253): 2 (uncompressed bytes in this segment=1812) in 0.19 seconds
+0057.744 (0) Table wp_wc_product_meta_lookup: finishing file(s) (2, 0.6 KB)
+0057.866 (0) Table wp_wc_reserved_stock: Total expected rows (approximate): 0
+0057.926 (0) Table wp_wc_reserved_stock: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=710) in 0.06 seconds
+0057.970 (0) Table wp_wc_reserved_stock: finishing file(s) (2, 0.4 KB)
+0058.004 (0) Table wp_wc_tax_rate_classes: Total expected rows (via COUNT): 2
+0058.028 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0058.128 (0) Table wp_wc_tax_rate_classes: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=852) in 0.14 seconds
+0058.182 (0) Table wp_wc_tax_rate_classes: finishing file(s) (2, 0.4 KB)
+0058.222 (0) Table wp_woocommerce_order_itemmeta: Total expected rows (via COUNT): 0
+0058.265 (0) Table wp_woocommerce_order_itemmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=807) in 0.06 seconds
+0058.321 (0) Table wp_woocommerce_order_itemmeta: finishing file(s) (2, 0.4 KB)
+0058.413 (0) Table wp_woocommerce_payment_tokenmeta: Total expected rows (via COUNT): 0
+0058.423 (0) Table wp_woocommerce_payment_tokenmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=834) in 0.03 seconds
+0058.451 (0) Table wp_woocommerce_payment_tokenmeta: finishing file(s) (2, 0.4 KB)
+0058.470 (0) Table wp_e_events: Total expected rows (via COUNT): 0
+0058.496 (0) Table wp_e_events: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=547) in 0.03 seconds
+0058.524 (0) Table wp_e_events: finishing file(s) (2, 0.4 KB)
+0058.550 (0) Table wp_wc_admin_note_actions: Total expected rows (via COUNT): 82
+0058.554 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0058.585 (0) Table wp_wc_admin_note_actions: Rows added in this batch (next record: 472): 82 (uncompressed bytes in this segment=15684) in 0.05 seconds
+0058.630 (0) Table wp_wc_admin_note_actions: finishing file(s) (2, 2.8 KB)
+0058.652 (0) Table wp_wc_admin_notes: Total expected rows (via COUNT): 58
+0058.659 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0058.667 (0) Table wp_wc_admin_notes: Rows added in this batch (next record: 58): 58 (uncompressed bytes in this segment=29352) in 0.03 seconds
+0058.713 (0) Table wp_wc_admin_notes: finishing file(s) (2, 6.5 KB)
+0058.753 (0) Table wp_wc_customer_lookup: Total expected rows (via COUNT): 0
+0058.773 (0) Table wp_wc_customer_lookup: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1434) in 0.03 seconds
+0058.819 (0) Table wp_wc_customer_lookup: finishing file(s) (2, 0.5 KB)
+0058.846 (0) Table wp_wc_download_log: Total expected rows (via COUNT): 0
+0058.855 (0) Table wp_wc_download_log: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=757) in 0.02 seconds
+0058.918 (0) Table wp_wc_download_log: finishing file(s) (2, 0.4 KB)
+0058.955 (0) Table wp_wc_order_addresses: Total expected rows (via COUNT): 0
+0058.973 (0) Table wp_wc_order_addresses: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1569) in 0.03 seconds
+0059.005 (0) Table wp_wc_order_addresses: finishing file(s) (2, 0.5 KB)
+0059.026 (0) Table wp_wc_order_coupon_lookup: Total expected rows (approximate): 0
+0059.041 (0) Table wp_wc_order_coupon_lookup: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=709) in 0.02 seconds
+0059.104 (0) Table wp_wc_order_coupon_lookup: finishing file(s) (2, 0.4 KB)
+0059.168 (0) Table wp_wc_order_operational_data: Total expected rows (via COUNT): 0
+0059.190 (0) Table wp_wc_order_operational_data: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1603) in 0.03 seconds
+0059.260 (0) Table wp_wc_order_operational_data: finishing file(s) (2, 0.6 KB)
+0059.293 (0) Table wp_wc_order_product_lookup: Total expected rows (approximate): 0
+0059.306 (0) Table wp_wc_order_product_lookup: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=1285) in 0.02 seconds
+0059.341 (0) Table wp_wc_order_product_lookup: finishing file(s) (2, 0.5 KB)
+0059.378 (0) Table wp_wc_order_stats: Total expected rows (via COUNT): 0
+0059.389 (0) Table wp_wc_order_stats: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1307) in 0.02 seconds
+0059.421 (0) Table wp_wc_order_stats: finishing file(s) (2, 0.5 KB)
+0059.446 (0) Table wp_wc_order_tax_lookup: Total expected rows (approximate): 0
+0059.473 (0) Table wp_wc_order_tax_lookup: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=791) in 0.03 seconds
+0059.521 (0) Table wp_wc_order_tax_lookup: finishing file(s) (2, 0.4 KB)
+0059.606 (0) Table wp_wc_orders: Total expected rows (via COUNT): 0
+0059.615 (0) Table wp_wc_orders: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1996) in 0.02 seconds
+0059.697 (0) Table wp_wc_orders: finishing file(s) (2, 0.6 KB)
+0059.762 (0) Table wp_wc_orders_meta: Total expected rows (via COUNT): 0
+0059.787 (0) Table wp_wc_orders_meta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=786) in 0.03 seconds
+0059.821 (0) Table wp_wc_orders_meta: finishing file(s) (2, 0.4 KB)
+0059.881 (0) Table wp_wc_product_attributes_lookup: Total expected rows (approximate): 0
+0059.923 (0) Table wp_wc_product_attributes_lookup: Rows added in this batch (next record: 1000): 2 (uncompressed bytes in this segment=1030) in 0.05 seconds
+0059.943 (0) Table wp_wc_product_attributes_lookup: finishing file(s) (2, 0.5 KB)
+0059.988 (0) Table wp_wc_product_download_directories: Total expected rows (via COUNT): 2
+0059.995 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0060.017 (0) Table wp_wc_product_download_directories: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=965) in 0.04 seconds
+0060.047 (0) Table wp_wc_product_download_directories: finishing file(s) (2, 0.5 KB)
+0060.075 (0) Table wp_wc_rate_limits: Total expected rows (via COUNT): 0
+0060.108 (0) Table wp_wc_rate_limits: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=710) in 0.04 seconds
+0060.149 (0) Table wp_wc_rate_limits: finishing file(s) (2, 0.4 KB)
+0060.177 (0) Table wp_wc_webhooks: Total expected rows (via COUNT): 0
+0060.187 (0) Table wp_wc_webhooks: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1325) in 0.02 seconds
+0060.217 (0) Table wp_wc_webhooks: finishing file(s) (2, 0.5 KB)
+0060.260 (0) Table wp_woocommerce_api_keys: Total expected rows (via COUNT): 0
+0060.267 (0) Table wp_woocommerce_api_keys: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1170) in 0.03 seconds
+0060.292 (0) Table wp_woocommerce_api_keys: finishing file(s) (2, 0.5 KB)
+0060.348 (0) Table wp_woocommerce_attribute_taxonomies: Total expected rows (via COUNT): 2
+0060.365 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0060.394 (0) Table wp_woocommerce_attribute_taxonomies: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=1213) in 0.08 seconds
+0060.464 (0) Table wp_woocommerce_attribute_taxonomies: finishing file(s) (2, 0.5 KB)
+0060.526 (0) Table wp_woocommerce_downloadable_product_permissions: Total expected rows (via COUNT): 0
+0060.562 (0) Table wp_woocommerce_downloadable_product_permissions: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1650) in 0.05 seconds
+0060.620 (0) Table wp_woocommerce_downloadable_product_permissions: finishing file(s) (2, 0.6 KB)
+0060.677 (0) Table wp_woocommerce_log: Total expected rows (via COUNT): 0
+0060.719 (0) Table wp_woocommerce_log: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=781) in 0.07 seconds
+0060.894 (0) Table wp_woocommerce_log: finishing file(s) (2, 0.4 KB)
+0060.935 (0) Table wp_woocommerce_order_items: Total expected rows (via COUNT): 0
+0060.961 (0) Table wp_woocommerce_order_items: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=775) in 0.04 seconds
+0061.099 (0) Table wp_woocommerce_order_items: finishing file(s) (2, 0.4 KB)
+0061.190 (0) Table wp_woocommerce_payment_tokens: Total expected rows (via COUNT): 0
+0061.226 (0) Table wp_woocommerce_payment_tokens: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=899) in 0.05 seconds
+0061.261 (0) Table wp_woocommerce_payment_tokens: finishing file(s) (2, 0.4 KB)
+0061.348 (0) Table wp_woocommerce_sessions: Total expected rows (via COUNT): 1
+0061.378 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0061.439 (0) Table wp_woocommerce_sessions: Rows added in this batch (next record: 3): 1 (uncompressed bytes in this segment=1704) in 0.12 seconds
+0061.494 (0) Table wp_woocommerce_sessions: finishing file(s) (2, 0.7 KB)
+0061.555 (0) Table wp_woocommerce_shipping_zone_locations: Total expected rows (via COUNT): 0
+0061.597 (0) Table wp_woocommerce_shipping_zone_locations: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=902) in 0.05 seconds
+0061.685 (0) Table wp_woocommerce_shipping_zone_locations: finishing file(s) (2, 0.4 KB)
+0061.759 (0) Table wp_woocommerce_shipping_zone_methods: Total expected rows (via COUNT): 0
+0062.024 (0) Table wp_woocommerce_shipping_zone_methods: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=851) in 0.30 seconds
+0062.100 (0) Table wp_woocommerce_shipping_zone_methods: finishing file(s) (2, 0.4 KB)
+0062.134 (0) Table wp_woocommerce_shipping_zones: Total expected rows (via COUNT): 0
+0062.141 (0) Table wp_woocommerce_shipping_zones: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=695) in 0.01 seconds
+0062.180 (0) Table wp_woocommerce_shipping_zones: finishing file(s) (2, 0.4 KB)
+0062.266 (0) Table wp_woocommerce_tax_rate_locations: Total expected rows (via COUNT): 0
+0062.285 (0) Table wp_woocommerce_tax_rate_locations: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=884) in 0.03 seconds
+0062.359 (0) Table wp_woocommerce_tax_rate_locations: finishing file(s) (2, 0.4 KB)
+0062.452 (0) Table wp_woocommerce_tax_rates: Total expected rows (via COUNT): 0
+0062.467 (0) Table wp_woocommerce_tax_rates: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1393) in 0.02 seconds
+0062.614 (0) Table wp_woocommerce_tax_rates: finishing file(s) (2, 0.5 KB)
+0062.644 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_options.table.tmpr16963.gz (1/51/fopen): adding to final database dump
+0062.660 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_options.table.gz (2/51/fopen): adding to final database dump
+0062.670 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_users.table.tmpr2.gz (3/51/fopen): adding to final database dump
+0062.682 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_users.table.gz (4/51/fopen): adding to final database dump
+0062.690 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_usermeta.table.tmpr40.gz (5/51/fopen): adding to final database dump
+0062.711 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_usermeta.table.gz (6/51/fopen): adding to final database dump
+0062.721 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_actionscheduler_actions.table.tmpr200.gz (7/51/fopen): adding to final database dump
+0062.737 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_actionscheduler_actions.table.gz (8/51/fopen): adding to final database dump
+0062.743 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_actionscheduler_claims.table.tmpr0.gz (9/51/fopen): adding to final database dump
+0062.763 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_actionscheduler_claims.table.gz (10/51/fopen): adding to final database dump
+0062.768 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_actionscheduler_groups.table.tmpr10.gz (11/51/fopen): adding to final database dump
+0062.777 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_actionscheduler_groups.table.gz (12/51/fopen): adding to final database dump
+0062.783 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_actionscheduler_logs.table.tmpr542.gz (13/51/fopen): adding to final database dump
+0062.790 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_actionscheduler_logs.table.gz (14/51/fopen): adding to final database dump
+0062.800 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_commentmeta.table.tmpr0.gz (15/51/fopen): adding to final database dump
+0062.821 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_commentmeta.table.gz (16/51/fopen): adding to final database dump
+0062.853 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_comments.table.tmpr2.gz (17/51/fopen): adding to final database dump
+0062.866 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_comments.table.gz (18/51/fopen): adding to final database dump
+0062.883 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_links.table.tmpr0.gz (19/51/fopen): adding to final database dump
+0062.894 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_links.table.gz (20/51/fopen): adding to final database dump
+0062.927 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_postmeta.table.tmpr6801.gz (21/51/fopen): adding to final database dump
+0062.944 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_postmeta.table.gz (22/51/fopen): adding to final database dump
+0062.955 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_posts.table.tmpr2658.gz (23/51/fopen): adding to final database dump
+0062.960 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_posts.table.gz (24/51/fopen): adding to final database dump
+0062.971 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_term_relationships.table.tmpr100001.gz (25/51/fopen): adding to final database dump
+0063.001 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_term_relationships.table.gz (26/51/fopen): adding to final database dump
+0063.022 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_term_taxonomy.table.tmpr56.gz (27/51/fopen): adding to final database dump
+0063.051 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_term_taxonomy.table.gz (28/51/fopen): adding to final database dump
+0063.067 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_termmeta.table.tmpr118.gz (29/51/fopen): adding to final database dump
+0063.083 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_termmeta.table.gz (30/51/fopen): adding to final database dump
+0063.109 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_terms.table.tmpr56.gz (31/51/fopen): adding to final database dump
+0063.153 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_terms.table.gz (32/51/fopen): adding to final database dump
+0063.177 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_category_lookup.table.tmpr1001.gz (33/51/fopen): adding to final database dump
+0063.208 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_category_lookup.table.gz (34/51/fopen): adding to final database dump
+0063.238 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_product_meta_lookup.table.tmpr254.gz (35/51/fopen): adding to final database dump
+0063.277 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_product_meta_lookup.table.gz (36/51/fopen): adding to final database dump
+0063.333 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_reserved_stock.table.tmpr1.gz (37/51/fopen): adding to final database dump
+0063.344 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_reserved_stock.table.gz (38/51/fopen): adding to final database dump
+0063.356 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_tax_rate_classes.table.tmpr3.gz (39/51/fopen): adding to final database dump
+0063.368 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_tax_rate_classes.table.gz (40/51/fopen): adding to final database dump
+0063.385 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_order_itemmeta.table.tmpr0.gz (41/51/fopen): adding to final database dump
+0063.423 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_order_itemmeta.table.gz (42/51/fopen): adding to final database dump
+0063.451 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_payment_tokenmeta.table.tmpr0.gz (43/51/fopen): adding to final database dump
+0063.543 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_payment_tokenmeta.table.gz (44/51/fopen): adding to final database dump
+0063.671 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_e_events.table.tmpr0.gz (45/51/fopen): adding to final database dump
+0063.700 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_e_events.table.gz (46/51/fopen): adding to final database dump
+0063.752 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_admin_note_actions.table.tmpr473.gz (47/51/fopen): adding to final database dump
+0063.775 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_admin_note_actions.table.gz (48/51/fopen): adding to final database dump
+0063.809 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_admin_notes.table.tmpr59.gz (49/51/fopen): adding to final database dump
+0063.874 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_admin_notes.table.gz (50/51/fopen): adding to final database dump
+0063.964 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_customer_lookup.table.tmpr0.gz (51/51/fopen): adding to final database dump
+0063.996 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_customer_lookup.table.gz (52/51/fopen): adding to final database dump
+0064.039 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_download_log.table.tmpr0.gz (53/51/fopen): adding to final database dump
+0064.123 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_download_log.table.gz (54/51/fopen): adding to final database dump
+0064.190 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_order_addresses.table.tmpr0.gz (55/51/fopen): adding to final database dump
+0064.224 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_order_addresses.table.gz (56/51/fopen): adding to final database dump
+0064.241 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_order_coupon_lookup.table.tmpr1.gz (57/51/fopen): adding to final database dump
+0064.267 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_order_coupon_lookup.table.gz (58/51/fopen): adding to final database dump
+0064.273 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_order_operational_data.table.tmpr0.gz (59/51/fopen): adding to final database dump
+0064.287 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_order_operational_data.table.gz (60/51/fopen): adding to final database dump
+0064.302 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_order_product_lookup.table.tmpr1.gz (61/51/fopen): adding to final database dump
+0064.328 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_order_product_lookup.table.gz (62/51/fopen): adding to final database dump
+0064.341 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_order_stats.table.tmpr0.gz (63/51/fopen): adding to final database dump
+0064.354 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_order_stats.table.gz (64/51/fopen): adding to final database dump
+0064.370 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_order_tax_lookup.table.tmpr1.gz (65/51/fopen): adding to final database dump
+0064.395 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_order_tax_lookup.table.gz (66/51/fopen): adding to final database dump
+0064.418 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_orders.table.tmpr0.gz (67/51/fopen): adding to final database dump
+0064.454 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_orders.table.gz (68/51/fopen): adding to final database dump
+0064.465 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_orders_meta.table.tmpr0.gz (69/51/fopen): adding to final database dump
+0064.489 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_orders_meta.table.gz (70/51/fopen): adding to final database dump
+0064.509 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_product_attributes_lookup.table.tmpr1001.gz (71/51/fopen): adding to final database dump
+0064.530 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_product_attributes_lookup.table.gz (72/51/fopen): adding to final database dump
+0064.639 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_product_download_directories.table.tmpr3.gz (73/51/fopen): adding to final database dump
+0064.680 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_product_download_directories.table.gz (74/51/fopen): adding to final database dump
+0064.720 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_rate_limits.table.tmpr0.gz (75/51/fopen): adding to final database dump
+0064.750 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_rate_limits.table.gz (76/51/fopen): adding to final database dump
+0064.763 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_webhooks.table.tmpr0.gz (77/51/fopen): adding to final database dump
+0064.770 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_wc_webhooks.table.gz (78/51/fopen): adding to final database dump
+0064.778 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_api_keys.table.tmpr0.gz (79/51/fopen): adding to final database dump
+0064.797 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_api_keys.table.gz (80/51/fopen): adding to final database dump
+0064.824 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_attribute_taxonomies.table.tmpr3.gz (81/51/fopen): adding to final database dump
+0064.864 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_attribute_taxonomies.table.gz (82/51/fopen): adding to final database dump
+0064.879 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_downloadable_product_permissions.table.tmpr0.gz (83/51/fopen): adding to final database dump
+0064.892 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_downloadable_product_permissions.table.gz (84/51/fopen): adding to final database dump
+0064.919 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_log.table.tmpr0.gz (85/51/fopen): adding to final database dump
+0064.937 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_log.table.gz (86/51/fopen): adding to final database dump
+0064.969 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_order_items.table.tmpr0.gz (87/51/fopen): adding to final database dump
+0065.013 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_order_items.table.gz (88/51/fopen): adding to final database dump
+0065.058 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_payment_tokens.table.tmpr0.gz (89/51/fopen): adding to final database dump
+0065.063 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_payment_tokens.table.gz (90/51/fopen): adding to final database dump
+0065.071 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_sessions.table.tmpr4.gz (91/51/fopen): adding to final database dump
+0065.082 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_sessions.table.gz (92/51/fopen): adding to final database dump
+0065.093 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_shipping_zone_locations.table.tmpr0.gz (93/51/fopen): adding to final database dump
+0065.121 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_shipping_zone_locations.table.gz (94/51/fopen): adding to final database dump
+0065.155 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_shipping_zone_methods.table.tmpr0.gz (95/51/fopen): adding to final database dump
+0065.247 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_shipping_zone_methods.table.gz (96/51/fopen): adding to final database dump
+0065.270 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_shipping_zones.table.tmpr0.gz (97/51/fopen): adding to final database dump
+0065.282 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_shipping_zones.table.gz (98/51/fopen): adding to final database dump
+0065.299 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_tax_rate_locations.table.tmpr0.gz (99/51/fopen): adding to final database dump
+0065.332 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_tax_rate_locations.table.gz (100/51/fopen): adding to final database dump
+0065.347 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_tax_rates.table.tmpr0.gz (101/51/fopen): adding to final database dump
+0065.358 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db-table-wp_woocommerce_tax_rates.table.gz (102/51/fopen): adding to final database dump
+0065.427 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db.gz: finished writing out complete database file (628.4 KB)
+0065.583 (0) Total database tables backed up: 51 (backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db.gz, size: 643643, sha1: e74e16748126bac796da23515f2f406b67d54763, sha256: 827ee34390b829a9295c973f3682b806da71e7207a2fd9eb46655c4f22a760a7)
+0065.703 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins.zip: plugins: This file has already been successfully processed
+0065.752 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins2.zip: plugins: This file has already been successfully processed
+0065.789 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-plugins3.zip: plugins: This file has already been successfully processed
+0065.808 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-themes.zip: themes: This file has already been successfully processed
+0065.831 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-uploads.zip: uploads: This file has already been successfully processed
+0065.836 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-others.zip: others: This file has already been successfully processed
+0065.847 (0) backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db.gz: db: This file has not yet been successfully uploaded: will queue
+0065.854 (0) Saving backup history. Total backup size: 92.4 MB
+0065.895 (0) Requesting upload of the files that have not yet been successfully uploaded (1)
+0065.971 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0065.997 (0) No remote despatch: user chose no remote backup service
+0066.010 (0) Recording as successfully uploaded: backup_2026-06-16-0827_Elevate_Research_93ad48baddb2-db.gz
+0066.059 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0066.099 (0) Resume backup (93ad48baddb2, 0): finish run
+0066.201 (0) Decremented the semaphore (fd) by 1
+0066.263 (0) Semaphore (fd) unlocked
+0066.283 (0) There were no errors in the uploads, so the 'resume' event (1) is being unscheduled
+0066.377 (0) No email will/can be sent - the user has not configured an email address.
+0066.488 (0) The backup succeeded and is now complete

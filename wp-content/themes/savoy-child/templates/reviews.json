@@ -1,0 +1,79 @@
+{
+  "version": "0.4",
+  "title": "Oath Reviews",
+  "type": "container",
+  "content": [
+    {
+      "id": "r0v1e00",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_css_classes": "oath-reviews",
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "flex_align_items": "center",
+        "flex_gap": { "unit": "px", "size": 40 },
+        "padding": { "unit": "px", "top": "100", "right": "0", "bottom": "100", "left": "0", "isLinked": false },
+        "background_background": "classic",
+        "background_color": "#F6F6F4"
+      },
+      "elements": [
+        {
+          "id": "r0head0",
+          "elType": "container",
+          "isInner": true,
+          "settings": { "flex_direction": "column", "flex_align_items": "center", "flex_gap": { "unit": "px", "size": 0 }, "width": { "unit": "%", "size": 100 } },
+          "elements": [
+            { "id": "r0eyeb0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-section-eyebrow", "title": "SOCIAL PROOF", "header_size": "h6", "align": "center" }, "elements": [] },
+            { "id": "r0titl0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-section-title", "title": "Trusted by Researchers", "header_size": "h2", "align": "center" }, "elements": [] }
+          ]
+        },
+        {
+          "id": "r0grid0",
+          "elType": "container",
+          "isInner": true,
+          "settings": { "_css_classes": "oath-reviews__grid", "flex_direction": "row", "flex_wrap": "wrap", "width": { "unit": "%", "size": 100 } },
+          "elements": [
+            {
+              "id": "r0c100",
+              "elType": "container",
+              "isInner": true,
+              "settings": { "_css_classes": "oath-review", "flex_direction": "column", "flex_gap": { "unit": "px", "size": 0 } },
+              "elements": [
+                { "id": "r0c1s00", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-review__stars", "title": "★★★★★", "header_size": "h6" }, "elements": [] },
+                { "id": "r0c1q00", "elType": "widget", "widgetType": "text-editor", "settings": { "_css_classes": "oath-review__quote", "editor": "<p>“Purity matched the COA exactly. Packaging was clean and shipping was fast. This is now my default supplier.”</p>" }, "elements": [] },
+                { "id": "r0c1n00", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-review__name", "title": "Dr. M. Alvarez", "header_size": "h5" }, "elements": [] },
+                { "id": "r0c1r00", "elType": "widget", "widgetType": "text-editor", "settings": { "_css_classes": "oath-review__role", "editor": "<p>Research Scientist</p>" }, "elements": [] }
+              ]
+            },
+            {
+              "id": "r0c200",
+              "elType": "container",
+              "isInner": true,
+              "settings": { "_css_classes": "oath-review", "flex_direction": "column", "flex_gap": { "unit": "px", "size": 0 } },
+              "elements": [
+                { "id": "r0c2s00", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-review__stars", "title": "★★★★★", "header_size": "h6" }, "elements": [] },
+                { "id": "r0c2q00", "elType": "widget", "widgetType": "text-editor", "settings": { "_css_classes": "oath-review__quote", "editor": "<p>“The third-party COA with every order is what won me over. Full transparency, no guesswork.”</p>" }, "elements": [] },
+                { "id": "r0c2n00", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-review__name", "title": "J. Chen", "header_size": "h5" }, "elements": [] },
+                { "id": "r0c2r00", "elType": "widget", "widgetType": "text-editor", "settings": { "_css_classes": "oath-review__role", "editor": "<p>Lab Manager</p>" }, "elements": [] }
+              ]
+            },
+            {
+              "id": "r0c300",
+              "elType": "container",
+              "isInner": true,
+              "settings": { "_css_classes": "oath-review", "flex_direction": "column", "flex_gap": { "unit": "px", "size": 0 } },
+              "elements": [
+                { "id": "r0c3s00", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-review__stars", "title": "★★★★★", "header_size": "h6" }, "elements": [] },
+                { "id": "r0c3q00", "elType": "widget", "widgetType": "text-editor", "settings": { "_css_classes": "oath-review__quote", "editor": "<p>“Consistent batch-to-batch quality and genuinely fast US shipping. Exactly what research work needs.”</p>" }, "elements": [] },
+                { "id": "r0c3n00", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-review__name", "title": "S. Whitman", "header_size": "h5" }, "elements": [] },
+                { "id": "r0c3r00", "elType": "widget", "widgetType": "text-editor", "settings": { "_css_classes": "oath-review__role", "editor": "<p>Independent Researcher</p>" }, "elements": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": []
+}

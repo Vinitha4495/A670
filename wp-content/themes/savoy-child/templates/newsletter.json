@@ -1,0 +1,28 @@
+{
+  "version": "0.4",
+  "title": "Oath Newsletter CTA",
+  "type": "container",
+  "content": [
+    {
+      "id": "n0e0w00",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_css_classes": "oath-news",
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "flex_align_items": "center",
+        "flex_gap": { "unit": "px", "size": 0 },
+        "padding": { "unit": "px", "top": "90", "right": "0", "bottom": "90", "left": "0", "isLinked": false },
+        "background_background": "classic",
+        "background_color": "#141414"
+      },
+      "elements": [
+        { "id": "n0titl0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-section-title", "title": "Join the List", "header_size": "h2", "align": "center" }, "elements": [] },
+        { "id": "n0sub00", "elType": "widget", "widgetType": "text-editor", "settings": { "_css_classes": "oath-news__sub", "editor": "<p>First access to new compounds, restocks, and lab updates. No spam — just the science.</p>" }, "elements": [] },
+        { "id": "n0form0", "elType": "widget", "widgetType": "shortcode", "settings": { "shortcode": "[contact-form-7 id=\"REPLACE_WITH_FORM_ID\" title=\"Newsletter\"]" }, "elements": [] }
+      ]
+    }
+  ],
+  "page_settings": []
+}

@@ -1,0 +1,7 @@
+0000.000 (1) Opened log file at time: Mon, 15 Jun 2026 13:01:39 +0000 on https://devapp.stallioni.com/A670
+0000.007 (1) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.26.5 WP: 7.0 PHP: 8.4.21 (fpm-fcgi, Linux mail.stallioni.com 6.8.0-110-generic #110-Ubuntu SMP PREEMPT_DYNAMIC Thu Mar 19 15:09:20 UTC 2026 x86_64) MySQL: 8.0.46-0ubuntu0.24.04.2 (max packet size=1073741824) WPLANG: en_US Server: Apache/2.4.67 (Ubuntu) safe_mode: 0 max_execution_time: 900 memory_limit: 2048M (used: 94.6M | 98M) multisite: N openssl: OpenSSL 3.0.13 30 Jan 2024 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.014 (1) Free space on disk containing Updraft's temporary directory: 292494.2 MB
+0000.020 (1) Requesting backup semaphore lock (udp_backupjob_d949743a70e1)
+0000.032 (1) [Debug] Lock option (updraft_lock_udp_backupjob_d949743a70e1, wp_options) was created in the database
+0000.045 (1) [Info] Lock (updraft_lock_udp_backupjob_d949743a70e1, wp_options) acquired after initialising the database
+0000.054 (1) This backup task (d949743a70e1) is either complete or began over 2 days ago: ending (1781528499.0238, ) (existing jobdata keys: )

@@ -1,0 +1,72 @@
+{
+  "version": "0.4",
+  "title": "Oath Featured Products",
+  "type": "container",
+  "content": [
+    {
+      "id": "f0a1b20",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_css_classes": "oath-featured",
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "flex_align_items": "center",
+        "flex_gap": { "unit": "px", "size": 36 },
+        "padding": { "unit": "px", "top": "100", "right": "0", "bottom": "100", "left": "0", "isLinked": false },
+        "background_background": "classic",
+        "background_color": "#FFFFFF"
+      },
+      "elements": [
+        {
+          "id": "f0head0",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "flex_direction": "column",
+            "flex_align_items": "center",
+            "flex_gap": { "unit": "px", "size": 0 },
+            "width": { "unit": "%", "size": 100 }
+          },
+          "elements": [
+            { "id": "f0eyeb0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-section-eyebrow", "title": "BESTSELLERS", "header_size": "h6", "align": "center" }, "elements": [] },
+            { "id": "f0titl0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-section-title", "title": "Featured Research Compounds", "header_size": "h2", "align": "center" }, "elements": [] }
+          ]
+        },
+        {
+          "id": "f0grid0",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "width": { "unit": "%", "size": 100 },
+            "flex_direction": "column"
+          },
+          "elements": [
+            {
+              "id": "f0shc00",
+              "elType": "widget",
+              "widgetType": "shortcode",
+              "settings": {
+                "shortcode": "[products limit=\"8\" columns=\"4\" visibility=\"featured\" orderby=\"popularity\"]"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "f0cta00",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "_css_classes": "oath-btn",
+            "text": "Shop All Compounds",
+            "link": { "url": "/shop", "is_external": "", "nofollow": "" },
+            "align": "center"
+          },
+          "elements": []
+        }
+      ]
+    }
+  ],
+  "page_settings": []
+}

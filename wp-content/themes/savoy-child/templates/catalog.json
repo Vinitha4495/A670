@@ -1,0 +1,131 @@
+{
+  "version": "0.4",
+  "title": "Oath Explore Catalog",
+  "type": "container",
+  "content": [
+    {
+      "id": "d0a1b20",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_css_classes": "oath-catalog",
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "flex_align_items": "center",
+        "flex_gap": { "unit": "px", "size": 36 },
+        "padding": { "unit": "px", "top": "100", "right": "0", "bottom": "100", "left": "0", "isLinked": false },
+        "background_background": "classic",
+        "background_color": "#FFFFFF"
+      },
+      "elements": [
+        {
+          "id": "d0head0",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "flex_direction": "column",
+            "flex_align_items": "center",
+            "flex_gap": { "unit": "px", "size": 0 },
+            "width": { "unit": "%", "size": 100 }
+          },
+          "elements": [
+            { "id": "d0eyeb0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-section-eyebrow", "title": "THE CATALOG", "header_size": "h6", "align": "center" }, "elements": [] },
+            { "id": "d0titl0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-section-title", "title": "Explore Our Catalog", "header_size": "h2", "align": "center" }, "elements": [] }
+          ]
+        },
+        {
+          "id": "d0grid0",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "_css_classes": "oath-catalog__grid",
+            "flex_direction": "row",
+            "flex_wrap": "wrap",
+            "width": { "unit": "%", "size": 100 }
+          },
+          "elements": [
+            {
+              "id": "card010",
+              "elType": "container",
+              "isInner": true,
+              "settings": { "_css_classes": "oath-card", "flex_direction": "column", "flex_gap": { "unit": "px", "size": 0 }, "link": { "url": "/product/bpc-157", "is_external": "", "nofollow": "" } },
+              "elements": [
+                { "id": "c01img0", "elType": "widget", "widgetType": "image", "settings": { "_css_classes": "oath-card__media", "image": { "url": "http://localhost/670/wp-content/themes/savoy-child/assets/placeholder.svg", "id": "" }, "image_size": "full" }, "elements": [] },
+                { "id": "c01nam0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-card__name", "title": "BPC-157", "header_size": "h3" }, "elements": [] },
+                { "id": "c01tag0", "elType": "widget", "widgetType": "text-editor", "settings": { "_css_classes": "oath-card__tag", "editor": "<p>Research peptide · 5mg</p>" }, "elements": [] }
+              ]
+            },
+            {
+              "id": "card020",
+              "elType": "container",
+              "isInner": true,
+              "settings": { "_css_classes": "oath-card", "flex_direction": "column", "flex_gap": { "unit": "px", "size": 0 }, "link": { "url": "/product/ghk-cu", "is_external": "", "nofollow": "" } },
+              "elements": [
+                { "id": "c02img0", "elType": "widget", "widgetType": "image", "settings": { "_css_classes": "oath-card__media", "image": { "url": "http://localhost/670/wp-content/themes/savoy-child/assets/placeholder.svg", "id": "" }, "image_size": "full" }, "elements": [] },
+                { "id": "c02nam0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-card__name", "title": "GHK-Cu", "header_size": "h3" }, "elements": [] },
+                { "id": "c02tag0", "elType": "widget", "widgetType": "text-editor", "settings": { "_css_classes": "oath-card__tag", "editor": "<p>Copper peptide · 50mg</p>" }, "elements": [] }
+              ]
+            },
+            {
+              "id": "card030",
+              "elType": "container",
+              "isInner": true,
+              "settings": { "_css_classes": "oath-card", "flex_direction": "column", "flex_gap": { "unit": "px", "size": 0 }, "link": { "url": "/product/cjc-1295-ipamorelin", "is_external": "", "nofollow": "" } },
+              "elements": [
+                { "id": "c03img0", "elType": "widget", "widgetType": "image", "settings": { "_css_classes": "oath-card__media", "image": { "url": "http://localhost/670/wp-content/themes/savoy-child/assets/placeholder.svg", "id": "" }, "image_size": "full" }, "elements": [] },
+                { "id": "c03nam0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-card__name", "title": "CJC-1295 / Ipamorelin", "header_size": "h3" }, "elements": [] },
+                { "id": "c03tag0", "elType": "widget", "widgetType": "text-editor", "settings": { "_css_classes": "oath-card__tag", "editor": "<p>Peptide blend · 10mg</p>" }, "elements": [] }
+              ]
+            },
+            {
+              "id": "card040",
+              "elType": "container",
+              "isInner": true,
+              "settings": { "_css_classes": "oath-card", "flex_direction": "column", "flex_gap": { "unit": "px", "size": 0 }, "link": { "url": "/product/wolverine", "is_external": "", "nofollow": "" } },
+              "elements": [
+                { "id": "c04img0", "elType": "widget", "widgetType": "image", "settings": { "_css_classes": "oath-card__media", "image": { "url": "http://localhost/670/wp-content/themes/savoy-child/assets/placeholder.svg", "id": "" }, "image_size": "full" }, "elements": [] },
+                { "id": "c04nam0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-card__name", "title": "WOLVERINE", "header_size": "h3" }, "elements": [] },
+                { "id": "c04tag0", "elType": "widget", "widgetType": "text-editor", "settings": { "_css_classes": "oath-card__tag", "editor": "<p>Recovery blend · BPC-157 + TB-500</p>" }, "elements": [] }
+              ]
+            },
+            {
+              "id": "card050",
+              "elType": "container",
+              "isInner": true,
+              "settings": { "_css_classes": "oath-card", "flex_direction": "column", "flex_gap": { "unit": "px", "size": 0 }, "link": { "url": "/product/glow", "is_external": "", "nofollow": "" } },
+              "elements": [
+                { "id": "c05img0", "elType": "widget", "widgetType": "image", "settings": { "_css_classes": "oath-card__media", "image": { "url": "http://localhost/670/wp-content/themes/savoy-child/assets/placeholder.svg", "id": "" }, "image_size": "full" }, "elements": [] },
+                { "id": "c05nam0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-card__name", "title": "GLOW", "header_size": "h3" }, "elements": [] },
+                { "id": "c05tag0", "elType": "widget", "widgetType": "text-editor", "settings": { "_css_classes": "oath-card__tag", "editor": "<p>Skin blend · GHK-Cu + BPC-157 + TB-500</p>" }, "elements": [] }
+              ]
+            },
+            {
+              "id": "card060",
+              "elType": "container",
+              "isInner": true,
+              "settings": { "_css_classes": "oath-card", "flex_direction": "column", "flex_gap": { "unit": "px", "size": 0 }, "link": { "url": "/product/epithalon", "is_external": "", "nofollow": "" } },
+              "elements": [
+                { "id": "c06img0", "elType": "widget", "widgetType": "image", "settings": { "_css_classes": "oath-card__media", "image": { "url": "http://localhost/670/wp-content/themes/savoy-child/assets/placeholder.svg", "id": "" }, "image_size": "full" }, "elements": [] },
+                { "id": "c06nam0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-card__name", "title": "Epithalon", "header_size": "h3" }, "elements": [] },
+                { "id": "c06tag0", "elType": "widget", "widgetType": "text-editor", "settings": { "_css_classes": "oath-card__tag", "editor": "<p>Research peptide · 10mg</p>" }, "elements": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d0cta00",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "_css_classes": "oath-btn",
+            "text": "Browse All Products",
+            "link": { "url": "/shop", "is_external": "", "nofollow": "" },
+            "align": "center"
+          },
+          "elements": []
+        }
+      ]
+    }
+  ],
+  "page_settings": []
+}

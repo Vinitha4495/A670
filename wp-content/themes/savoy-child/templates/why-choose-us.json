@@ -1,0 +1,116 @@
+{
+  "version": "0.4",
+  "title": "Oath Why Choose Us",
+  "type": "container",
+  "content": [
+    {
+      "id": "e0a1b20",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_css_classes": "oath-why",
+        "content_width": "boxed",
+        "flex_direction": "row",
+        "flex_direction_mobile": "column",
+        "flex_align_items": "center",
+        "flex_gap": { "unit": "px", "size": 64, "column": "64", "row": "40" },
+        "padding": { "unit": "px", "top": "100", "right": "0", "bottom": "100", "left": "0", "isLinked": false },
+        "background_background": "classic",
+        "background_color": "#F6F6F4"
+      },
+      "elements": [
+        {
+          "id": "e0intr0",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "_css_classes": "oath-why__intro",
+            "width": { "unit": "%", "size": 46 },
+            "width_mobile": { "unit": "%", "size": 100 },
+            "flex_direction": "column",
+            "flex_gap": { "unit": "px", "size": 0 }
+          },
+          "elements": [
+            { "id": "e0eyeb0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-section-eyebrow", "title": "WHY OATH", "header_size": "h6" }, "elements": [] },
+            { "id": "e0titl0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-section-title", "title": "Direct From the Lab. Nothing in Between.", "header_size": "h2" }, "elements": [] },
+            { "id": "e0lead0", "elType": "widget", "widgetType": "text-editor", "settings": { "_css_classes": "oath-why__lead", "editor": "<p>We manufacture and sell direct — no resellers, no middlemen, no markup games. That means independently verified quality at a fair price, with a Certificate of Analysis in every order.</p>" }, "elements": [] },
+            {
+              "id": "e0btnc0",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": { "_css_classes": "oath-btn", "text": "View Products", "link": { "url": "/shop", "is_external": "", "nofollow": "" }, "_margin": { "unit": "px", "top": "30", "right": "0", "bottom": "0", "left": "0", "isLinked": false } },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "e0list0",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "_css_classes": "oath-why__list",
+            "width": { "unit": "%", "size": 46 },
+            "width_mobile": { "unit": "%", "size": 100 },
+            "flex_direction": "column",
+            "flex_gap": { "unit": "px", "size": 22 }
+          },
+          "elements": [
+            {
+              "id": "e0val10",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "_css_classes": "oath-value",
+                "position": "left",
+                "title_text": "Direct-From-Lab Pricing",
+                "description_text": "No resellers inflating the price. You pay for the compound, not the supply chain.",
+                "selected_icon": { "value": "fas fa-flask", "library": "fa-solid" }
+              },
+              "elements": []
+            },
+            {
+              "id": "e0val20",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "_css_classes": "oath-value",
+                "position": "left",
+                "title_text": "Independently Tested",
+                "description_text": "Third-party labs verify identity and purity. Real COAs, published for every batch.",
+                "selected_icon": { "value": "fas fa-vial", "library": "fa-solid" }
+              },
+              "elements": []
+            },
+            {
+              "id": "e0val30",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "_css_classes": "oath-value",
+                "position": "left",
+                "title_text": "Made in the USA",
+                "description_text": "Domestic manufacturing and quality control — not sourced from unverified overseas labs.",
+                "selected_icon": { "value": "fas fa-shield-alt", "library": "fa-solid" }
+              },
+              "elements": []
+            },
+            {
+              "id": "e0val40",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "_css_classes": "oath-value",
+                "position": "left",
+                "title_text": "Fast, Discreet Shipping",
+                "description_text": "Cold-chain packaging where needed, shipped quickly and discreetly from the USA.",
+                "selected_icon": { "value": "fas fa-shipping-fast", "library": "fa-solid" }
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": []
+}

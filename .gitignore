@@ -1,0 +1,16 @@
+# WordPress core (optional if you don't want full WP)
+wp-config.php
+wp-content/uploads/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node modules (if any)
+node_modules/
+
+# Cache
+*.cache

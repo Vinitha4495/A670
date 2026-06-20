@@ -1,0 +1,83 @@
+{
+  "version": "0.4",
+  "title": "Oath Journal Teaser",
+  "type": "container",
+  "content": [
+    {
+      "id": "j0r0n00",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_css_classes": "oath-journal",
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "flex_align_items": "center",
+        "flex_gap": { "unit": "px", "size": 40 },
+        "padding": { "unit": "px", "top": "100", "right": "0", "bottom": "100", "left": "0", "isLinked": false },
+        "background_background": "classic",
+        "background_color": "#FFFFFF"
+      },
+      "elements": [
+        {
+          "id": "j0head0",
+          "elType": "container",
+          "isInner": true,
+          "settings": { "flex_direction": "column", "flex_align_items": "center", "flex_gap": { "unit": "px", "size": 0 }, "width": { "unit": "%", "size": 100 } },
+          "elements": [
+            { "id": "j0eyeb0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-section-eyebrow", "title": "EDUCATION", "header_size": "h6", "align": "center" }, "elements": [] },
+            { "id": "j0titl0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-section-title", "title": "From the Lab Notes", "header_size": "h2", "align": "center" }, "elements": [] }
+          ]
+        },
+        {
+          "id": "j0grid0",
+          "elType": "container",
+          "isInner": true,
+          "settings": { "_css_classes": "oath-journal__grid", "flex_direction": "row", "flex_wrap": "wrap", "width": { "unit": "%", "size": 100 } },
+          "elements": [
+            {
+              "id": "j0p100",
+              "elType": "container",
+              "isInner": true,
+              "settings": { "_css_classes": "oath-post", "flex_direction": "column", "flex_gap": { "unit": "px", "size": 0 }, "link": { "url": "/blog/understanding-coas", "is_external": "", "nofollow": "" } },
+              "elements": [
+                { "id": "j0p1i00", "elType": "widget", "widgetType": "image", "settings": { "_css_classes": "oath-post__media", "image": { "url": "http://localhost/670/wp-content/themes/savoy-child/assets/placeholder.svg", "id": "" }, "image_size": "full" }, "elements": [] },
+                { "id": "j0p1c00", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-post__cat", "title": "GUIDE", "header_size": "h6" }, "elements": [] },
+                { "id": "j0p1t00", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-post__title", "title": "How to Read a Certificate of Analysis", "header_size": "h3" }, "elements": [] }
+              ]
+            },
+            {
+              "id": "j0p200",
+              "elType": "container",
+              "isInner": true,
+              "settings": { "_css_classes": "oath-post", "flex_direction": "column", "flex_gap": { "unit": "px", "size": 0 }, "link": { "url": "/blog/storage-and-handling", "is_external": "", "nofollow": "" } },
+              "elements": [
+                { "id": "j0p2i00", "elType": "widget", "widgetType": "image", "settings": { "_css_classes": "oath-post__media", "image": { "url": "http://localhost/670/wp-content/themes/savoy-child/assets/placeholder.svg", "id": "" }, "image_size": "full" }, "elements": [] },
+                { "id": "j0p2c00", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-post__cat", "title": "BEST PRACTICES", "header_size": "h6" }, "elements": [] },
+                { "id": "j0p2t00", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-post__title", "title": "Storage & Handling for Research Compounds", "header_size": "h3" }, "elements": [] }
+              ]
+            },
+            {
+              "id": "j0p300",
+              "elType": "container",
+              "isInner": true,
+              "settings": { "_css_classes": "oath-post", "flex_direction": "column", "flex_gap": { "unit": "px", "size": 0 }, "link": { "url": "/blog/purity-testing-explained", "is_external": "", "nofollow": "" } },
+              "elements": [
+                { "id": "j0p3i00", "elType": "widget", "widgetType": "image", "settings": { "_css_classes": "oath-post__media", "image": { "url": "http://localhost/670/wp-content/themes/savoy-child/assets/placeholder.svg", "id": "" }, "image_size": "full" }, "elements": [] },
+                { "id": "j0p3c00", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-post__cat", "title": "SCIENCE", "header_size": "h6" }, "elements": [] },
+                { "id": "j0p3t00", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-post__title", "title": "Purity Testing Methods, Explained", "header_size": "h3" }, "elements": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "j0cta00",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": { "_css_classes": "oath-btn", "text": "Read the Journal", "link": { "url": "/blog", "is_external": "", "nofollow": "" }, "align": "center" },
+          "elements": []
+        }
+      ]
+    }
+  ],
+  "page_settings": []
+}

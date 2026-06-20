@@ -1,0 +1,321 @@
+0000.000 (0) Opened log file at time: Tue, 16 Jun 2026 04:07:23 +0000 on https://devapp.stallioni.com/A670
+0000.011 (0) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.26.5 WP: 7.0 PHP: 8.4.21 (fpm-fcgi, Linux mail.stallioni.com 6.8.0-110-generic #110-Ubuntu SMP PREEMPT_DYNAMIC Thu Mar 19 15:09:20 UTC 2026 x86_64) MySQL: 8.0.46-0ubuntu0.24.04.2 (max packet size=1073741824) WPLANG: en_US Server: Apache/2.4.67 (Ubuntu) safe_mode: 0 max_execution_time: 900 memory_limit: 2048M (used: 10.2M | 48M) multisite: N openssl: OpenSSL 3.0.13 30 Jan 2024 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.025 (0) Free space on disk containing Updraft's temporary directory: 292402.5 MB
+0000.040 (0) Tasks: Backup files: 1 (schedule: daily) Backup DB:  (schedule: daily)
+0000.050 (0) Processed schedules. Combining jobs from identical schedules. Tasks now: Backup files: 1 Backup DB: 1
+0000.092 (0) Requesting semaphore lock (fd) (apparently via scheduler: last_scheduled_action_called_at=1781527850, seconds_ago=54993)
+0000.114 (0) Semaphore (fd, wp_options) was stuck, set lock time to 2026-06-16 04:07:23
+0000.127 (0) Semaphore (fd, wp_options) reset to 1
+0000.134 (0) Set semaphore last lock (fd) time to 2026-06-16 04:07:23
+0000.140 (0) Semaphore lock (fd) complete
+0000.173 (0) Backup run: resumption=0, nonce=711442cafda5, file_nonce=711442cafda5 begun at=1781582843 (0s ago), job type=backup
+0000.193 (0) Scheduling a resumption (1) after 300 seconds (1781583143) in case this run gets aborted
+0000.221 (0) Checking if we have a zip executable available
+0000.239 (0) Testing: /usr/bin/zip
+0000.258 (0) Output: zip warning: binziptest/test.zip not found or empty
+0000.266 (0) Output: adding: binziptest/subdir1/	(in=0) (out=0) (stored 0%)
+0000.275 (0) Output: adding: binziptest/subdir1/subdir2/	(in=0) (out=0) (stored 0%)
+0000.283 (0) Output: adding: binziptest/subdir1/subdir2/test.html	(in=131) (out=107) (deflated 18%)
+0000.289 (0) Output: total bytes=131, compressed=107 -> 18% savings
+0000.301 (0) Output: adding: binziptest/subdir1/subdir2/test2.html	(in=138) (out=113) (deflated 18%)
+0000.318 (0) Output: total bytes=269, compressed=220 -> 18% savings
+0000.325 (0) Working binary zip found: /usr/bin/zip
+0000.341 (0) Zip engine: found/will use a binary zip: /usr/bin/zip
+0000.355 (0) Creation of backups of directories: beginning
+0000.370 (0) No backup of plugins: excluded by user's options
+0000.376 (0) No backup of themes: excluded by user's options
+0000.381 (0) No backup of uploads: excluded by user's options
+0000.389 (0) No backup of mu-plugins: excluded by user's options
+0000.394 (0) No backup of others: excluded by user's options
+0000.429 (0) Saving backup status to database (elements: 0)
+0000.447 (0) Beginning creation of database dump (WordPress DB)
+0000.457 (0) SQL compatibility mode is: NO_ZERO_IN_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION
+0000.483 (0) Testing potential mysqldump binary: /usr/bin/mysqldump
+0000.619 (0) Output: /*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;\n/*!40103 SET TIME_ZONE='+00:00' */;\n/*!40014 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0 */;\n/*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;\n/*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;\n/*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;\nDROP TABLE IF EXISTS `wp_options`;\n/*!40101 SET @saved_cs_client     = @@character_set_client */;\n/*!50503 SET character_set_client = utf8mb4 */;\n (truncated - 1615 bytes total)
+0000.629 (0) Working binary mysqldump found: /usr/bin/mysqldump
+0000.710 (0) Table wp_options: Total expected rows (via COUNT): 620
+0000.838 (0) Table wp_options: Rows added in this batch (next record: 13051): 615 (uncompressed bytes in this segment=2454980) in 0.14 seconds
+0000.914 (0) Table wp_options: finishing file(s) (2, 418.8 KB)
+0000.960 (0) Table wp_users: Total expected rows (via COUNT): 1
+0000.970 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0001.011 (0) Table wp_users: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=1600) in 0.06 seconds
+0001.057 (0) Table wp_users: finishing file(s) (2, 0.6 KB)
+0001.109 (0) Table wp_usermeta: Total expected rows (via COUNT): 32
+0001.118 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0001.139 (0) Table wp_usermeta: Rows added in this batch (next record: 33): 32 (uncompressed bytes in this segment=3604) in 0.04 seconds
+0001.204 (0) Table wp_usermeta: finishing file(s) (2, 1.7 KB)
+0001.252 (0) Table wp_actionscheduler_actions: Total expected rows (via COUNT): 136
+0001.268 (0) Table is relatively small; fetch_rows will thus be: 250 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0001.288 (0) Table wp_actionscheduler_actions: Rows added in this batch (next record: 147): 136 (uncompressed bytes in this segment=63959) in 0.05 seconds
+0001.358 (0) Table wp_actionscheduler_actions: finishing file(s) (2, 5.4 KB)
+0001.398 (0) Table wp_actionscheduler_claims: Total expected rows (via COUNT): 0
+0001.539 (0) Table wp_actionscheduler_claims: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=621) in 0.15 seconds
+0001.636 (0) Table wp_actionscheduler_claims: finishing file(s) (2, 0.4 KB)
+0001.716 (0) Table wp_actionscheduler_groups: Total expected rows (via COUNT): 8
+0001.721 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0001.741 (0) Table wp_actionscheduler_groups: Rows added in this batch (next record: 8): 8 (uncompressed bytes in this segment=875) in 0.03 seconds
+0001.783 (0) Table wp_actionscheduler_groups: finishing file(s) (2, 0.5 KB)
+0001.809 (0) Table wp_actionscheduler_logs: Total expected rows (via COUNT): 384
+0001.818 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0001.856 (0) Table wp_actionscheduler_logs: Rows added in this batch (next record: 386): 384 (uncompressed bytes in this segment=34194) in 0.05 seconds
+0001.943 (0) Table wp_actionscheduler_logs: finishing file(s) (2, 3.9 KB)
+0002.147 (0) Table wp_commentmeta: Total expected rows (via COUNT): 0
+0002.181 (0) Table wp_commentmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=721) in 0.12 seconds
+0002.248 (0) Table wp_commentmeta: finishing file(s) (2, 0.4 KB)
+0002.301 (0) Table wp_comments: Total expected rows (via COUNT): 1
+0002.304 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0002.321 (0) Table wp_comments: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=2553) in 0.02 seconds
+0002.459 (0) Table wp_comments: finishing file(s) (2, 0.8 KB)
+0002.521 (0) Table wp_links: Total expected rows (via COUNT): 0
+0002.535 (0) Table wp_links: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1496) in 0.02 seconds
+0002.577 (0) Table wp_links: finishing file(s) (2, 0.5 KB)
+0002.625 (0) Table wp_postmeta: Total expected rows (approximate): 5427
+0002.684 (0) Table wp_postmeta: Rows added in this batch (next record: 5988): 4964 (uncompressed bytes in this segment=1506711) in 0.07 seconds
+0002.717 (0) Table wp_postmeta: finishing file(s) (2, 85.7 KB)
+0002.759 (0) Table wp_posts: Total expected rows (via COUNT): 439
+0002.773 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0002.840 (0) Table wp_posts: Rows added in this batch (next record: 2618): 439 (uncompressed bytes in this segment=553140) in 0.10 seconds
+0002.875 (0) Table wp_posts: finishing file(s) (2, 39.6 KB)
+0002.894 (0) Table wp_term_relationships: Total expected rows (approximate): 419
+0002.919 (0) Table wp_term_relationships: Rows added in this batch (next record: 100000): 419 (uncompressed bytes in this segment=6997) in 0.03 seconds
+0003.008 (0) Table wp_term_relationships: finishing file(s) (2, 1.4 KB)
+0003.094 (0) Table wp_term_taxonomy: Total expected rows (via COUNT): 55
+0003.104 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0003.142 (0) Table wp_term_taxonomy: Rows added in this batch (next record: 55): 55 (uncompressed bytes in this segment=2956) in 0.07 seconds
+0003.230 (0) Table wp_term_taxonomy: finishing file(s) (2, 0.9 KB)
+0003.307 (0) Table wp_termmeta: Total expected rows (via COUNT): 117
+0003.318 (0) Table is relatively small; fetch_rows will thus be: 200 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0003.340 (0) Table wp_termmeta: Rows added in this batch (next record: 117): 117 (uncompressed bytes in this segment=4579) in 0.04 seconds
+0003.377 (0) Table wp_termmeta: finishing file(s) (2, 1 KB)
+0003.400 (0) Table wp_terms: Total expected rows (via COUNT): 55
+0003.409 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0003.422 (0) Table wp_terms: Rows added in this batch (next record: 55): 55 (uncompressed bytes in this segment=2570) in 0.03 seconds
+0003.446 (0) Table wp_terms: finishing file(s) (2, 1 KB)
+0003.480 (0) Table wp_wc_category_lookup: Total expected rows (approximate): 5
+0003.511 (0) Table wp_wc_category_lookup: Rows added in this batch (next record: 1000): 5 (uncompressed bytes in this segment=625) in 0.03 seconds
+0003.556 (0) Table wp_wc_category_lookup: finishing file(s) (2, 0.4 KB)
+0003.642 (0) Table wp_wc_product_meta_lookup: Total expected rows (via COUNT): 0
+0003.660 (0) Table wp_wc_product_meta_lookup: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1561) in 0.03 seconds
+0003.693 (0) Table wp_wc_product_meta_lookup: finishing file(s) (2, 0.6 KB)
+0003.716 (0) Table wp_wc_reserved_stock: Total expected rows (approximate): 0
+0003.724 (0) Table wp_wc_reserved_stock: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=710) in 0.01 seconds
+0003.753 (0) Table wp_wc_reserved_stock: finishing file(s) (2, 0.4 KB)
+0003.783 (0) Table wp_wc_tax_rate_classes: Total expected rows (via COUNT): 2
+0003.792 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0003.830 (0) Table wp_wc_tax_rate_classes: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=852) in 0.05 seconds
+0003.962 (0) Table wp_wc_tax_rate_classes: finishing file(s) (2, 0.4 KB)
+0004.092 (0) Table wp_woocommerce_order_itemmeta: Total expected rows (via COUNT): 0
+0004.110 (0) Table wp_woocommerce_order_itemmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=807) in 0.05 seconds
+0004.143 (0) Table wp_woocommerce_order_itemmeta: finishing file(s) (2, 0.4 KB)
+0004.207 (0) Table wp_woocommerce_payment_tokenmeta: Total expected rows (via COUNT): 0
+0004.219 (0) Table wp_woocommerce_payment_tokenmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=834) in 0.03 seconds
+0004.348 (0) Table wp_woocommerce_payment_tokenmeta: finishing file(s) (2, 0.4 KB)
+0004.388 (0) Table wp_e_events: Total expected rows (via COUNT): 0
+0004.413 (0) Table wp_e_events: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=547) in 0.03 seconds
+0004.484 (0) Table wp_e_events: finishing file(s) (2, 0.4 KB)
+0004.543 (0) Table wp_wc_admin_note_actions: Total expected rows (via COUNT): 82
+0004.582 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0004.636 (0) Table wp_wc_admin_note_actions: Rows added in this batch (next record: 394): 82 (uncompressed bytes in this segment=15684) in 0.12 seconds
+0004.677 (0) Table wp_wc_admin_note_actions: finishing file(s) (2, 2.8 KB)
+0004.741 (0) Table wp_wc_admin_notes: Total expected rows (via COUNT): 58
+0004.764 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0004.795 (0) Table wp_wc_admin_notes: Rows added in this batch (next record: 58): 58 (uncompressed bytes in this segment=29352) in 0.08 seconds
+0004.853 (0) Table wp_wc_admin_notes: finishing file(s) (2, 6.5 KB)
+0004.902 (0) Table wp_wc_customer_lookup: Total expected rows (via COUNT): 0
+0004.945 (0) Table wp_wc_customer_lookup: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1434) in 0.07 seconds
+0005.017 (0) Table wp_wc_customer_lookup: finishing file(s) (2, 0.5 KB)
+0005.091 (0) Table wp_wc_download_log: Total expected rows (via COUNT): 0
+0005.117 (0) Table wp_wc_download_log: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=757) in 0.03 seconds
+0005.187 (0) Table wp_wc_download_log: finishing file(s) (2, 0.4 KB)
+0005.256 (0) Table wp_wc_order_addresses: Total expected rows (via COUNT): 0
+0005.359 (0) Table wp_wc_order_addresses: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1569) in 0.14 seconds
+0005.390 (0) Table wp_wc_order_addresses: finishing file(s) (2, 0.5 KB)
+0005.419 (0) Table wp_wc_order_coupon_lookup: Total expected rows (approximate): 0
+0005.427 (0) Table wp_wc_order_coupon_lookup: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=709) in 0.01 seconds
+0005.460 (0) Table wp_wc_order_coupon_lookup: finishing file(s) (2, 0.4 KB)
+0005.497 (0) Table wp_wc_order_operational_data: Total expected rows (via COUNT): 0
+0005.502 (0) Table wp_wc_order_operational_data: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1603) in 0.01 seconds
+0005.533 (0) Table wp_wc_order_operational_data: finishing file(s) (2, 0.6 KB)
+0005.595 (0) Table wp_wc_order_product_lookup: Total expected rows (approximate): 0
+0005.614 (0) Table wp_wc_order_product_lookup: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=1285) in 0.02 seconds
+0005.712 (0) Table wp_wc_order_product_lookup: finishing file(s) (2, 0.5 KB)
+0005.760 (0) Table wp_wc_order_stats: Total expected rows (via COUNT): 0
+0005.780 (0) Table wp_wc_order_stats: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1307) in 0.03 seconds
+0005.834 (0) Table wp_wc_order_stats: finishing file(s) (2, 0.5 KB)
+0005.906 (0) Table wp_wc_order_tax_lookup: Total expected rows (approximate): 0
+0005.944 (0) Table wp_wc_order_tax_lookup: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=791) in 0.04 seconds
+0006.064 (0) Table wp_wc_order_tax_lookup: finishing file(s) (2, 0.4 KB)
+0006.249 (0) Table wp_wc_orders: Total expected rows (via COUNT): 0
+0006.299 (0) Table wp_wc_orders: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1996) in 0.08 seconds
+0006.334 (0) Table wp_wc_orders: finishing file(s) (2, 0.6 KB)
+0006.469 (0) Table wp_wc_orders_meta: Total expected rows (via COUNT): 0
+0006.651 (0) Table wp_wc_orders_meta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=786) in 0.21 seconds
+0006.676 (0) Table wp_wc_orders_meta: finishing file(s) (2, 0.4 KB)
+0006.763 (0) Table wp_wc_product_attributes_lookup: Total expected rows (approximate): 0
+0006.791 (0) Table wp_wc_product_attributes_lookup: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=907) in 0.03 seconds
+0006.868 (0) Table wp_wc_product_attributes_lookup: finishing file(s) (2, 0.4 KB)
+0006.954 (0) Table wp_wc_product_download_directories: Total expected rows (via COUNT): 2
+0006.964 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0007.054 (0) Table wp_wc_product_download_directories: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=965) in 0.11 seconds
+0007.216 (0) Table wp_wc_product_download_directories: finishing file(s) (2, 0.5 KB)
+0007.312 (0) Table wp_wc_rate_limits: Total expected rows (via COUNT): 0
+0007.365 (0) Table wp_wc_rate_limits: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=710) in 0.06 seconds
+0007.489 (0) Table wp_wc_rate_limits: finishing file(s) (2, 0.4 KB)
+0007.600 (0) Table wp_wc_webhooks: Total expected rows (via COUNT): 0
+0007.615 (0) Table wp_wc_webhooks: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1325) in 0.02 seconds
+0007.797 (0) Table wp_wc_webhooks: finishing file(s) (2, 0.5 KB)
+0008.302 (0) Table wp_woocommerce_api_keys: Total expected rows (via COUNT): 0
+0008.329 (0) Table wp_woocommerce_api_keys: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1170) in 0.30 seconds
+0008.418 (0) Table wp_woocommerce_api_keys: finishing file(s) (2, 0.5 KB)
+0008.594 (0) Table wp_woocommerce_attribute_taxonomies: Total expected rows (via COUNT): 2
+0008.700 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0008.753 (0) Table wp_woocommerce_attribute_taxonomies: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=1213) in 0.17 seconds
+0009.081 (0) Table wp_woocommerce_attribute_taxonomies: finishing file(s) (2, 0.5 KB)
+0009.146 (0) Table wp_woocommerce_downloadable_product_permissions: Total expected rows (via COUNT): 0
+0009.192 (0) Table wp_woocommerce_downloadable_product_permissions: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1650) in 0.06 seconds
+0009.258 (0) Table wp_woocommerce_downloadable_product_permissions: finishing file(s) (2, 0.6 KB)
+0009.363 (0) Table wp_woocommerce_log: Total expected rows (via COUNT): 0
+0009.390 (0) Table wp_woocommerce_log: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=781) in 0.06 seconds
+0009.535 (0) Table wp_woocommerce_log: finishing file(s) (2, 0.4 KB)
+0009.708 (0) Table wp_woocommerce_order_items: Total expected rows (via COUNT): 0
+0009.800 (0) Table wp_woocommerce_order_items: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=775) in 0.10 seconds
+0009.899 (0) Table wp_woocommerce_order_items: finishing file(s) (2, 0.4 KB)
+0009.992 (0) Table wp_woocommerce_payment_tokens: Total expected rows (via COUNT): 0
+0010.023 (0) Table wp_woocommerce_payment_tokens: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=899) in 0.05 seconds
+0010.129 (0) Table wp_woocommerce_payment_tokens: finishing file(s) (2, 0.4 KB)
+0010.354 (0) Table wp_woocommerce_sessions: Total expected rows (via COUNT): 1
+0010.653 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0010.760 (0) Table wp_woocommerce_sessions: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=1704) in 0.48 seconds
+0010.907 (0) Table wp_woocommerce_sessions: finishing file(s) (2, 0.7 KB)
+0010.977 (0) Table wp_woocommerce_shipping_zone_locations: Total expected rows (via COUNT): 0
+0011.014 (0) Table wp_woocommerce_shipping_zone_locations: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=902) in 0.04 seconds
+0011.053 (0) Table wp_woocommerce_shipping_zone_locations: finishing file(s) (2, 0.4 KB)
+0011.109 (0) Table wp_woocommerce_shipping_zone_methods: Total expected rows (via COUNT): 0
+0011.120 (0) Table wp_woocommerce_shipping_zone_methods: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=851) in 0.02 seconds
+0011.222 (0) Table wp_woocommerce_shipping_zone_methods: finishing file(s) (2, 0.4 KB)
+0011.289 (0) Table wp_woocommerce_shipping_zones: Total expected rows (via COUNT): 0
+0011.299 (0) Table wp_woocommerce_shipping_zones: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=695) in 0.03 seconds
+0011.345 (0) Table wp_woocommerce_shipping_zones: finishing file(s) (2, 0.4 KB)
+0011.402 (0) Table wp_woocommerce_tax_rate_locations: Total expected rows (via COUNT): 0
+0011.424 (0) Table wp_woocommerce_tax_rate_locations: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=884) in 0.04 seconds
+0011.469 (0) Table wp_woocommerce_tax_rate_locations: finishing file(s) (2, 0.4 KB)
+0011.589 (0) Table wp_woocommerce_tax_rates: Total expected rows (via COUNT): 0
+0011.610 (0) Table wp_woocommerce_tax_rates: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1393) in 0.06 seconds
+0011.686 (0) Table wp_woocommerce_tax_rates: finishing file(s) (2, 0.5 KB)
+0011.701 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_options.table.tmpr13052.gz (1/51/fopen): adding to final database dump
+0011.712 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_options.table.gz (2/51/fopen): adding to final database dump
+0011.724 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_users.table.tmpr2.gz (3/51/fopen): adding to final database dump
+0011.731 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_users.table.gz (4/51/fopen): adding to final database dump
+0011.735 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_usermeta.table.tmpr34.gz (5/51/fopen): adding to final database dump
+0011.743 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_usermeta.table.gz (6/51/fopen): adding to final database dump
+0011.750 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_actionscheduler_actions.table.tmpr148.gz (7/51/fopen): adding to final database dump
+0011.765 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_actionscheduler_actions.table.gz (8/51/fopen): adding to final database dump
+0011.780 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_actionscheduler_claims.table.tmpr0.gz (9/51/fopen): adding to final database dump
+0011.793 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_actionscheduler_claims.table.gz (10/51/fopen): adding to final database dump
+0011.815 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_actionscheduler_groups.table.tmpr9.gz (11/51/fopen): adding to final database dump
+0011.823 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_actionscheduler_groups.table.gz (12/51/fopen): adding to final database dump
+0011.836 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_actionscheduler_logs.table.tmpr387.gz (13/51/fopen): adding to final database dump
+0011.849 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_actionscheduler_logs.table.gz (14/51/fopen): adding to final database dump
+0011.875 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_commentmeta.table.tmpr0.gz (15/51/fopen): adding to final database dump
+0011.905 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_commentmeta.table.gz (16/51/fopen): adding to final database dump
+0011.920 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_comments.table.tmpr2.gz (17/51/fopen): adding to final database dump
+0011.948 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_comments.table.gz (18/51/fopen): adding to final database dump
+0011.966 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_links.table.tmpr0.gz (19/51/fopen): adding to final database dump
+0011.984 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_links.table.gz (20/51/fopen): adding to final database dump
+0012.003 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_postmeta.table.tmpr5989.gz (21/51/fopen): adding to final database dump
+0012.012 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_postmeta.table.gz (22/51/fopen): adding to final database dump
+0012.035 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_posts.table.tmpr2619.gz (23/51/fopen): adding to final database dump
+0012.046 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_posts.table.gz (24/51/fopen): adding to final database dump
+0012.073 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_term_relationships.table.tmpr100001.gz (25/51/fopen): adding to final database dump
+0012.088 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_term_relationships.table.gz (26/51/fopen): adding to final database dump
+0012.099 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_term_taxonomy.table.tmpr56.gz (27/51/fopen): adding to final database dump
+0012.113 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_term_taxonomy.table.gz (28/51/fopen): adding to final database dump
+0012.123 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_termmeta.table.tmpr118.gz (29/51/fopen): adding to final database dump
+0012.137 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_termmeta.table.gz (30/51/fopen): adding to final database dump
+0012.147 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_terms.table.tmpr56.gz (31/51/fopen): adding to final database dump
+0012.174 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_terms.table.gz (32/51/fopen): adding to final database dump
+0012.186 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_category_lookup.table.tmpr1001.gz (33/51/fopen): adding to final database dump
+0012.200 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_category_lookup.table.gz (34/51/fopen): adding to final database dump
+0012.210 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_product_meta_lookup.table.tmpr0.gz (35/51/fopen): adding to final database dump
+0012.225 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_product_meta_lookup.table.gz (36/51/fopen): adding to final database dump
+0012.267 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_reserved_stock.table.tmpr1.gz (37/51/fopen): adding to final database dump
+0012.303 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_reserved_stock.table.gz (38/51/fopen): adding to final database dump
+0012.330 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_tax_rate_classes.table.tmpr3.gz (39/51/fopen): adding to final database dump
+0012.386 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_tax_rate_classes.table.gz (40/51/fopen): adding to final database dump
+0012.395 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_order_itemmeta.table.tmpr0.gz (41/51/fopen): adding to final database dump
+0012.408 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_order_itemmeta.table.gz (42/51/fopen): adding to final database dump
+0012.415 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_payment_tokenmeta.table.tmpr0.gz (43/51/fopen): adding to final database dump
+0012.425 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_payment_tokenmeta.table.gz (44/51/fopen): adding to final database dump
+0012.433 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_e_events.table.tmpr0.gz (45/51/fopen): adding to final database dump
+0012.442 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_e_events.table.gz (46/51/fopen): adding to final database dump
+0012.449 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_admin_note_actions.table.tmpr395.gz (47/51/fopen): adding to final database dump
+0012.463 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_admin_note_actions.table.gz (48/51/fopen): adding to final database dump
+0012.476 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_admin_notes.table.tmpr59.gz (49/51/fopen): adding to final database dump
+0012.580 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_admin_notes.table.gz (50/51/fopen): adding to final database dump
+0012.626 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_customer_lookup.table.tmpr0.gz (51/51/fopen): adding to final database dump
+0012.651 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_customer_lookup.table.gz (52/51/fopen): adding to final database dump
+0012.674 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_download_log.table.tmpr0.gz (53/51/fopen): adding to final database dump
+0012.688 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_download_log.table.gz (54/51/fopen): adding to final database dump
+0012.704 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_order_addresses.table.tmpr0.gz (55/51/fopen): adding to final database dump
+0012.734 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_order_addresses.table.gz (56/51/fopen): adding to final database dump
+0012.747 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_order_coupon_lookup.table.tmpr1.gz (57/51/fopen): adding to final database dump
+0012.756 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_order_coupon_lookup.table.gz (58/51/fopen): adding to final database dump
+0012.775 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_order_operational_data.table.tmpr0.gz (59/51/fopen): adding to final database dump
+0012.783 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_order_operational_data.table.gz (60/51/fopen): adding to final database dump
+0012.795 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_order_product_lookup.table.tmpr1.gz (61/51/fopen): adding to final database dump
+0012.813 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_order_product_lookup.table.gz (62/51/fopen): adding to final database dump
+0012.827 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_order_stats.table.tmpr0.gz (63/51/fopen): adding to final database dump
+0012.834 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_order_stats.table.gz (64/51/fopen): adding to final database dump
+0012.841 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_order_tax_lookup.table.tmpr1.gz (65/51/fopen): adding to final database dump
+0012.894 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_order_tax_lookup.table.gz (66/51/fopen): adding to final database dump
+0012.912 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_orders.table.tmpr0.gz (67/51/fopen): adding to final database dump
+0012.935 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_orders.table.gz (68/51/fopen): adding to final database dump
+0012.947 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_orders_meta.table.tmpr0.gz (69/51/fopen): adding to final database dump
+0012.975 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_orders_meta.table.gz (70/51/fopen): adding to final database dump
+0013.125 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_product_attributes_lookup.table.tmpr1.gz (71/51/fopen): adding to final database dump
+0013.206 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_product_attributes_lookup.table.gz (72/51/fopen): adding to final database dump
+0013.251 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_product_download_directories.table.tmpr3.gz (73/51/fopen): adding to final database dump
+0013.269 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_product_download_directories.table.gz (74/51/fopen): adding to final database dump
+0013.385 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_rate_limits.table.tmpr0.gz (75/51/fopen): adding to final database dump
+0013.591 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_rate_limits.table.gz (76/51/fopen): adding to final database dump
+0013.609 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_webhooks.table.tmpr0.gz (77/51/fopen): adding to final database dump
+0013.645 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_wc_webhooks.table.gz (78/51/fopen): adding to final database dump
+0013.662 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_api_keys.table.tmpr0.gz (79/51/fopen): adding to final database dump
+0013.697 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_api_keys.table.gz (80/51/fopen): adding to final database dump
+0013.721 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_attribute_taxonomies.table.tmpr3.gz (81/51/fopen): adding to final database dump
+0013.742 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_attribute_taxonomies.table.gz (82/51/fopen): adding to final database dump
+0013.761 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_downloadable_product_permissions.table.tmpr0.gz (83/51/fopen): adding to final database dump
+0013.790 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_downloadable_product_permissions.table.gz (84/51/fopen): adding to final database dump
+0013.824 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_log.table.tmpr0.gz (85/51/fopen): adding to final database dump
+0013.834 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_log.table.gz (86/51/fopen): adding to final database dump
+0013.841 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_order_items.table.tmpr0.gz (87/51/fopen): adding to final database dump
+0013.888 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_order_items.table.gz (88/51/fopen): adding to final database dump
+0013.906 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_payment_tokens.table.tmpr0.gz (89/51/fopen): adding to final database dump
+0013.915 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_payment_tokens.table.gz (90/51/fopen): adding to final database dump
+0013.926 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_sessions.table.tmpr2.gz (91/51/fopen): adding to final database dump
+0013.932 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_sessions.table.gz (92/51/fopen): adding to final database dump
+0013.952 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_shipping_zone_locations.table.tmpr0.gz (93/51/fopen): adding to final database dump
+0013.973 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_shipping_zone_locations.table.gz (94/51/fopen): adding to final database dump
+0013.991 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_shipping_zone_methods.table.tmpr0.gz (95/51/fopen): adding to final database dump
+0014.008 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_shipping_zone_methods.table.gz (96/51/fopen): adding to final database dump
+0014.015 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_shipping_zones.table.tmpr0.gz (97/51/fopen): adding to final database dump
+0014.023 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_shipping_zones.table.gz (98/51/fopen): adding to final database dump
+0014.032 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_tax_rate_locations.table.tmpr0.gz (99/51/fopen): adding to final database dump
+0014.058 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_tax_rate_locations.table.gz (100/51/fopen): adding to final database dump
+0014.072 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_tax_rates.table.tmpr0.gz (101/51/fopen): adding to final database dump
+0014.112 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db-table-wp_woocommerce_tax_rates.table.gz (102/51/fopen): adding to final database dump
+0014.210 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db.gz: finished writing out complete database file (586.3 KB)
+0014.303 (0) Total database tables backed up: 51 (backup_2026-06-16-0407_Elevate_Research_711442cafda5-db.gz, size: 600520, sha1: eb564efcac9d824fbbd8efeb271abe78b6cf7e30, sha256: 300ca443cb99ee5770e13f4a906bef74aa17fd803108896d7051cd4ec35bbca4)
+0014.390 (0) backup_2026-06-16-0407_Elevate_Research_711442cafda5-db.gz: db: This file has not yet been successfully uploaded: will queue
+0014.422 (0) Saving backup history. Total backup size: 586.4 KB
+0014.465 (0) Requesting upload of the files that have not yet been successfully uploaded (1)
+0014.580 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0014.610 (0) No remote despatch: user chose no remote backup service
+0014.625 (0) Recording as successfully uploaded: backup_2026-06-16-0407_Elevate_Research_711442cafda5-db.gz
+0014.649 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0014.704 (0) Resume backup (711442cafda5, 0): finish run
+0014.805 (0) Decremented the semaphore (fd) by 1
+0014.832 (0) Semaphore (fd) unlocked
+0014.856 (0) There were no errors in the uploads, so the 'resume' event (1) is being unscheduled
+0014.929 (0) No email will/can be sent - the user has not configured an email address.
+0014.962 (0) The backup succeeded and is now complete

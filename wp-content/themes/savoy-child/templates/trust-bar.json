@@ -1,0 +1,95 @@
+{
+  "version": "0.4",
+  "title": "Oath Trust Bar",
+  "type": "container",
+  "content": [
+    {
+      "id": "b1c2d30",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_css_classes": "oath-trustbar",
+        "content_width": "boxed",
+        "flex_direction": "row",
+        "flex_justify_content": "space-between",
+        "flex_align_items": "center",
+        "flex_wrap": "wrap",
+        "flex_gap": { "unit": "px", "size": 24, "column": "24", "row": "24" },
+        "padding": { "unit": "px", "top": "34", "right": "0", "bottom": "34", "left": "0", "isLinked": false },
+        "background_background": "classic",
+        "background_color": "#F6F6F4"
+      },
+      "elements": [
+        {
+          "id": "c1a2b30",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "_css_classes": "oath-trustbar__stat",
+            "width": { "unit": "%", "size": 23 },
+            "width_mobile": { "unit": "%", "size": 46 },
+            "flex_direction": "column",
+            "flex_align_items": "center",
+            "flex_gap": { "unit": "px", "size": 0 }
+          },
+          "elements": [
+            { "id": "c1aval0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-stat-value", "title": "Third-Party", "header_size": "h3" }, "elements": [] },
+            { "id": "c1alab0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-stat-label", "title": "Lab Tested", "header_size": "h6" }, "elements": [] }
+          ]
+        },
+        {
+          "id": "c2a2b30",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "_css_classes": "oath-trustbar__stat",
+            "width": { "unit": "%", "size": 23 },
+            "width_mobile": { "unit": "%", "size": 46 },
+            "flex_direction": "column",
+            "flex_align_items": "center",
+            "flex_gap": { "unit": "px", "size": 0 }
+          },
+          "elements": [
+            { "id": "c2aval0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-stat-value", "title": "99%+", "header_size": "h3" }, "elements": [] },
+            { "id": "c2alab0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-stat-label", "title": "Verified Purity", "header_size": "h6" }, "elements": [] }
+          ]
+        },
+        {
+          "id": "c3a2b30",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "_css_classes": "oath-trustbar__stat",
+            "width": { "unit": "%", "size": 23 },
+            "width_mobile": { "unit": "%", "size": 46 },
+            "flex_direction": "column",
+            "flex_align_items": "center",
+            "flex_gap": { "unit": "px", "size": 0 }
+          },
+          "elements": [
+            { "id": "c3aval0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-stat-value", "title": "USA", "header_size": "h3" }, "elements": [] },
+            { "id": "c3alab0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-stat-label", "title": "Manufactured", "header_size": "h6" }, "elements": [] }
+          ]
+        },
+        {
+          "id": "c4a2b30",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "_css_classes": "oath-trustbar__stat",
+            "width": { "unit": "%", "size": 23 },
+            "width_mobile": { "unit": "%", "size": 46 },
+            "flex_direction": "column",
+            "flex_align_items": "center",
+            "flex_gap": { "unit": "px", "size": 0 }
+          },
+          "elements": [
+            { "id": "c4aval0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-stat-value", "title": "COA", "header_size": "h3" }, "elements": [] },
+            { "id": "c4alab0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-stat-label", "title": "Every Order", "header_size": "h6" }, "elements": [] }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": []
+}

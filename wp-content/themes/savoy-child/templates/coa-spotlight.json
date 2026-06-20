@@ -1,0 +1,117 @@
+{
+  "version": "0.4",
+  "title": "Oath COA Spotlight",
+  "type": "container",
+  "content": [
+    {
+      "id": "a0c0a10",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_css_classes": "oath-coa",
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "flex_gap": { "unit": "px", "size": 56 },
+        "padding": { "unit": "px", "top": "100", "right": "0", "bottom": "100", "left": "0", "isLinked": false },
+        "background_background": "classic",
+        "background_color": "#141414"
+      },
+      "elements": [
+        {
+          "id": "a0top00",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "flex_direction": "row",
+            "flex_direction_mobile": "column",
+            "flex_align_items": "center",
+            "flex_gap": { "unit": "px", "size": 64, "column": "64", "row": "40" },
+            "width": { "unit": "%", "size": 100 }
+          },
+          "elements": [
+            {
+              "id": "a0copy0",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "width": { "unit": "%", "size": 50 },
+                "width_mobile": { "unit": "%", "size": 100 },
+                "flex_direction": "column",
+                "flex_gap": { "unit": "px", "size": 0 }
+              },
+              "elements": [
+                { "id": "a0eyeb0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-section-eyebrow", "title": "LAB RESULTS", "header_size": "h6" }, "elements": [] },
+                { "id": "a0titl0", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-section-title", "title": "Every Batch, Independently Verified.", "header_size": "h2" }, "elements": [] },
+                { "id": "a0lead0", "elType": "widget", "widgetType": "text-editor", "settings": { "_css_classes": "oath-coa__lead", "editor": "<p>We don't ask you to take our word for it. Every batch is sent to an independent, third-party laboratory for identity and purity testing — and the Certificate of Analysis is published for you to review before and after you buy.</p>" }, "elements": [] },
+                { "id": "a0btn00", "elType": "widget", "widgetType": "button", "settings": { "_css_classes": "oath-btn", "text": "View All COAs", "link": { "url": "/coas", "is_external": "", "nofollow": "" }, "_margin": { "unit": "px", "top": "30", "right": "0", "bottom": "0", "left": "0", "isLinked": false } }, "elements": [] }
+              ]
+            },
+            {
+              "id": "a0doc00",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "_css_classes": "oath-coa__doc",
+                "width": { "unit": "%", "size": 50 },
+                "width_mobile": { "unit": "%", "size": 100 },
+                "flex_direction": "column",
+                "flex_align_items": "center"
+              },
+              "elements": [
+                { "id": "a0img00", "elType": "widget", "widgetType": "image", "settings": { "image": { "url": "http://localhost/670/wp-content/themes/savoy-child/assets/placeholder.svg", "id": "" }, "image_size": "full", "align": "center" }, "elements": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "a0step0",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "_css_classes": "oath-coa__steps",
+            "flex_direction": "row",
+            "flex_direction_mobile": "column",
+            "flex_gap": { "unit": "px", "size": 40, "column": "40", "row": "32" },
+            "width": { "unit": "%", "size": 100 }
+          },
+          "elements": [
+            {
+              "id": "a0s100",
+              "elType": "container",
+              "isInner": true,
+              "settings": { "_css_classes": "oath-coa__step", "width": { "unit": "%", "size": 33 }, "width_mobile": { "unit": "%", "size": 100 }, "flex_direction": "column", "flex_gap": { "unit": "px", "size": 0 } },
+              "elements": [
+                { "id": "a0s1n00", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-step__num", "title": "01", "header_size": "h3" }, "elements": [] },
+                { "id": "a0s1t00", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-step__title", "title": "Manufactured in the USA", "header_size": "h4" }, "elements": [] },
+                { "id": "a0s1d00", "elType": "widget", "widgetType": "text-editor", "settings": { "_css_classes": "oath-step__desc", "editor": "<p>Synthesized and packaged under controlled conditions in a domestic facility.</p>" }, "elements": [] }
+              ]
+            },
+            {
+              "id": "a0s200",
+              "elType": "container",
+              "isInner": true,
+              "settings": { "_css_classes": "oath-coa__step", "width": { "unit": "%", "size": 33 }, "width_mobile": { "unit": "%", "size": 100 }, "flex_direction": "column", "flex_gap": { "unit": "px", "size": 0 } },
+              "elements": [
+                { "id": "a0s2n00", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-step__num", "title": "02", "header_size": "h3" }, "elements": [] },
+                { "id": "a0s2t00", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-step__title", "title": "Third-Party Lab Tested", "header_size": "h4" }, "elements": [] },
+                { "id": "a0s2d00", "elType": "widget", "widgetType": "text-editor", "settings": { "_css_classes": "oath-step__desc", "editor": "<p>An independent lab verifies identity and purity for every production batch.</p>" }, "elements": [] }
+              ]
+            },
+            {
+              "id": "a0s300",
+              "elType": "container",
+              "isInner": true,
+              "settings": { "_css_classes": "oath-coa__step", "width": { "unit": "%", "size": 33 }, "width_mobile": { "unit": "%", "size": 100 }, "flex_direction": "column", "flex_gap": { "unit": "px", "size": 0 } },
+              "elements": [
+                { "id": "a0s3n00", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-step__num", "title": "03", "header_size": "h3" }, "elements": [] },
+                { "id": "a0s3t00", "elType": "widget", "widgetType": "heading", "settings": { "_css_classes": "oath-step__title", "title": "COA Published", "header_size": "h4" }, "elements": [] },
+                { "id": "a0s3d00", "elType": "widget", "widgetType": "text-editor", "settings": { "_css_classes": "oath-step__desc", "editor": "<p>Results are published and included with your order — full transparency, every time.</p>" }, "elements": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": []
+}
